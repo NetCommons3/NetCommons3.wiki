@@ -25,7 +25,7 @@
         * composer
         * bower
     * 外部サービス
-        * Packagist
+        1. Packagist
         * TravisCI
         * Coverall
         * VersionEye（何？）
