@@ -6,3 +6,5 @@ Formの開始タグを作成する。
 プラグインによってはこれら２つのパラメータ設定を無効にしたい場合は意図的に設定すること。  
 （ng-keydownでEnterキーで自動的にSubmitする動作のガードをここに追加できないか  
 基本的にNetCommonsFormの場合にはFrame.id, Block.idのhidden-inputがつくのではないのか？
+
+https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommonsFormHelper.md
