@@ -10,3 +10,5 @@
 			),
 		),
 ```
+
+https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/PermissionComponent.md
