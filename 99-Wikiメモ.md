@@ -2,7 +2,7 @@ NetCommonsの開発ドキュメントWikiのメモです。
 
 ### ドキュメントルール
 目次のページです。
-https://github.com/NetCommons3/NetCommons3/wiki/00.NetCommons3%E9%96%8B%E7%99%BA%E3%83%89%E3%82%AD%E3%83%A5%E3%83%A1%E3%83%B3%E3%83%88
+https://github.com/NetCommons3/NetCommons3/wiki/00.NetCommons3開発ドキュメント
 
 
 NetCommons3の開発ルールは  
