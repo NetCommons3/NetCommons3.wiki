@@ -6,7 +6,8 @@ https://github.com/NetCommons3/NetCommons3/wiki/00.NetCommons3%E9%96%8B%E7%99%BA
 
 
 NetCommons3の開発ルールは  
-https://github.com/NetCommons3/NetCommons3/wiki/3_.-%E9%96%8B%E7%99%BA%E3%83%AB%E3%83%BC%E3%83%AB%EF%BC%88%E3%83%A1%E3%83%A2%EF%BC%89
+https://github.com/NetCommons3/NetCommons3/wiki/開発ルール
+
 に追記していってください。
 ページの内容が大きくなってきたら、分割します。
 
