@@ -20,8 +20,8 @@ phpdocの実行
 composerでevert/phpdoc-mdをインストールするとMD形式で出力できる。  
 /var/www/app配下で実行。  
 ./app/Pluginの中身をループしてphpdoc 及び phpdocmd を実行。  
-phpdoc の実行は./app配下、./app/Plugin/NetCommons配下、./app/Plugin/対象プラグイン配下から出力するように指定している。
-Migrationとかは実行後消した。
+phpdoc の実行は./app配下、./app/Plugin/NetCommons配下、./app/Plugin/対象プラグイン配下から出力するように指定している。  
+Migrationとかは実行後消した。  
 　　→ifで判断しようと思ったが、1回作れば後はプラグイン単位で実行と思ってやめた。
 
 ```
