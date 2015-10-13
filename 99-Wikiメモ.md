@@ -21,6 +21,8 @@ composerでevert/phpdoc-mdをインストールするとMD形式で出力でき�
 /var/www/app配下で実行。  
 ./app/Pluginの中身をループしてphpdoc 及び phpdocmd を実行。  
 phpdoc の実行は./app配下、./app/Plugin/NetCommons配下、./app/Plugin/対象プラグイン配下から出力するように指定している。
+Migrationとかは実行後消した。
+　　→ifで判断しようと思ったが、1回作れば後はプラグイン単位で実行と思ってやめた。
 
 ```
 #!/bin/bash
@@ -28,7 +30,7 @@ phpdoc の実行は./app配下、./app/Plugin/NetCommons配下、./app/Plugin/�
 for file in `ls -F ./app/Plugin/ | grep /`; do
 	./vendors/bin/phpdoc -d "./app/Controller/,./app/Lib/,./app/Locale/,./app/Model/,./app/Test/,./app/Vendor/,./app/View/,./app/Plugin/NetCommons/,./app/Plugin/$file"   -i "*/Config/*" -t ../docs/phpdocXml/$file --template="xml"
 	mkdir ../docs/phpdocMd/$file
-	./vendors/bin/phpdocmd ../docs/phpdocXml/$filestructure.xml ../docs/phpdocMd/$file
+	./vendors/bin/phpdocmd ../docs/phpdocXml/${file}structure.xml ../docs/phpdocMd/$file
 done
 ```
 
