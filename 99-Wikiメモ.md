@@ -16,6 +16,21 @@ https://github.com/NetCommons3/NetCommons3/wiki/開発ルール
 （今週中に目次に上がっているプログラムのページは作ってしまいます。
 書きたいのにページがない場合は、自分でページ作成してください。）
 
+phpdocの実行  
+composerでevert/phpdoc-mdをインストールするとMD形式で出力できる。  
+/var/www/app配下で実行。  
+./app/Pluginの中身をループしてphpdoc 及び phpdocmd を実行。  
+phpdoc の実行は./app配下、./app/Plugin/NetCommons配下、./app/Plugin/対象プラグイン配下から出力するように指定している。
+
+```
+#!/bin/bash
+
+for file in `ls -F ./app/Plugin/ | grep /`; do
+	./vendors/bin/phpdoc -d "./app/Controller/,./app/Lib/,./app/Locale/,./app/Model/,./app/Test/,./app/Vendor/,./app/View/,./app/Plugin/NetCommons/,./app/Plugin/$file"   -i "*/Config/*" -t ../docs/phpdocXml/$file --template="xml"
+	mkdir ../docs/phpdocMd/$file
+	./vendors/bin/phpdocmd ../docs/phpdocXml/$filestructure.xml ../docs/phpdocMd/$file
+done
+```
 
 ### wikiについて要調査
 * Homeのページって絶対トップに来ちゃう？？
