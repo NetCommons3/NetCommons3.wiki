@@ -2,7 +2,7 @@ NetCommonsの開発ドキュメントWikiのメモです。
 
 ### ドキュメントルール
 目次のページです。
-https://github.com/NetCommons3/NetCommons3/wiki/00.NetCommons3開発ドキュメント
+https://github.com/NetCommons3/NetCommons3/wiki/NetCommons3開発ドキュメント
 
 
 NetCommons3の開発ルールは  
@@ -13,8 +13,6 @@ https://github.com/NetCommons3/NetCommons3/wiki/開発ルール
 
 個別のプルグラムファイル（Utirity.Currentなど）の情報は
 クラス名のページを作成し記述してください。
-（今週中に目次に上がっているプログラムのページは作ってしまいます。
-書きたいのにページがない場合は、自分でページ作成してください。）
 
 phpdocの実行  
 composerでevert/phpdoc-mdをインストールするとMD形式で出力できる。  
@@ -40,4 +38,5 @@ done
 * タイトルに「*」使うとCloneで文字化けする。
 * 章立ての番号とリンク先ページタイトルを合わせるのが、大変そう  
 　採番はやめる？？？  
-  SideBarのPagesにある順番もローマ数字がアルファベットなのでそろわない。。。
+    SideBarのPagesにある順番もローマ数字がアルファベットなのでそろわない。。。
+　　→採番やめた
