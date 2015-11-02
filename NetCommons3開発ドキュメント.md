@@ -36,7 +36,11 @@
     * Jenkins（いる？）
 
 ## 開発ルール
-* [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/3.開発ルール)
+* [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
+
+## 単体テスト
+* [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
+
 
 ## リファレンス
 * [ERD](https://github.comNetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
