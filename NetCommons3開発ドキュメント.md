@@ -1,7 +1,7 @@
 このWikiはNetCommons3のプラグイン開発、ソースコード修正、拡張をするためのドキュメントです。
 
 ## NetCommons3の概要
-* ページ構造
+* [ページ構造](https://github.com/NetCommons3/NetCommons3/wiki/ページ構造)
 * ルーム
 * グループ
 * スペース
