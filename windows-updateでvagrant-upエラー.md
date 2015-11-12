@@ -24,7 +24,7 @@ The virtual machine 'XXXXX(仮想マシン名)' has terminated unexpectedly duri
 インターフェース: IMachine {XXXXXXXX-XXXX-XXXX-XXXX-XXXXXXXXXXXX}
 ```
 
-検索すると以下がヒットしました。
+検索すると以下がヒットしました。<br>
 http://qiita.com/yusuke-k/items/e1cedaa421be4de25e33
 
 VirtualBoxのVersionが関係ありそうなので、4.3.30→4.3.32にアップデートしたところ直りました。
