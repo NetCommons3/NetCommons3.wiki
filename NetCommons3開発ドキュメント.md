@@ -22,7 +22,7 @@
 * 開発ツール
     * Bootstrap
     * PHPUnit
-    * PHPMD
+    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
     * PHP_CodeSniffer
     * PHPCPD
     * phpDocumentor2
@@ -37,6 +37,7 @@
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
+    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
 
 ## 単体テスト
 * [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
