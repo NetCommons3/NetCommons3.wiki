@@ -49,6 +49,7 @@
 * [日時処理(Utility.NetCommonsTime)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsTime.md#netcommonstime)
 * [画像認証(VisualCaptchaプラグイン)](https://github.com/NetCommons3/VisualCaptcha#visualcaptcha)
 * [認証キー(AuthorizationKeysプラグイン)](https://github.com/NetCommons3/AuthorizationKeys#authorizationkeys)
+* [カテゴリー(Categoriesプラグイン)](https://github.com/NetCommons3/Categories#categories)
 * [イイネ！ヤダネ！(Likesプラグイン)](https://github.com/NetCommons3/Likes#likes)
 * [権限判定（NetCommons.PermissionComponent）](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/PermissionComponent.md#permissioncomponent)
 * [多言語対応について](https://github.com/NetCommons3/NetCommons3/wiki/多言語対応について)
