@@ -2,8 +2,8 @@ PHPMDを利用しています。
 PHPMDを実行し、エラーがない状態でコミットしてください。
 #### 実行例
 ```
-$ cd /var/www/app
-$ ./vendors/bin/phpmd ./app/Plugin/プラグイン名/  text /etc/phpmd/rules.xml
+$ cd /var/www/app/app
+$ ../vendors/bin/phpmd ./Plugin/プラグイン名/  text /etc/phpmd/rules.xml
 ```
 
 #### 参考
