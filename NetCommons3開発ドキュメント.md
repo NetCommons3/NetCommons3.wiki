@@ -54,6 +54,7 @@
 * [権限判定（NetCommons.PermissionComponent）](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/PermissionComponent.md#permissioncomponent)
 * [多言語対応について](https://github.com/NetCommons3/NetCommons3/wiki/多言語対応について)
 * [バリデーションについて](https://github.com/NetCommons3/NetCommons3/wiki/バリデーションについて)
+* [デバッグについて](https://github.com/NetCommons3/NetCommons3/wiki/デバッグ)
 * モデル
     * [スーパークラス(NetCommons.NetCommonsAppModel)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsAppModel.md#netcommonsappmodel)
 * ビヘイビア
