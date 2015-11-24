@@ -11,7 +11,7 @@ https://github.com/NetCommons3/NetCommons3/wiki/開発ルール
 に追記していってください。
 ページの内容が大きくなってきたら、分割します。
 
-個別のプルグラムファイル（Utirity.Currentなど）の情報は
+個別のプログラムファイル（Utirity.Currentなど）の情報は
 クラス名のページを作成し記述してください。
 
 phpdocの実行  
