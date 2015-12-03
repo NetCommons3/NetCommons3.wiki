@@ -45,6 +45,7 @@
 
 ## リファレンス
 * [ERD](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
+* URL：BlockIdが付くとかをまとめる
 * [ブロック処理（Blocksプラグイン）](https://github.com/NetCommons3/Blocks#blocks)
 * [日時処理(Utility.NetCommonsTime)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsTime.md#netcommonstime)
 * [画像認証(VisualCaptchaプラグイン)](https://github.com/NetCommons3/VisualCaptcha#visualcaptcha)
