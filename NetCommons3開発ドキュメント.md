@@ -44,7 +44,20 @@
 
 
 ## リファレンス
+
+### DB設計
+
 * [ERD](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
+
+### 資料
+
+* [多言語対応について](https://github.com/NetCommons3/NetCommons3/wiki/多言語対応について)
+* [バリデーションについて](https://github.com/NetCommons3/NetCommons3/wiki/バリデーションについて)
+* [デバッグについて](https://github.com/NetCommons3/NetCommons3/wiki/デバッグ)
+* [ページ制御](https://github.com/NetCommons3/NetCommons3/wiki/ページ制御)
+
+### 共通プラグイン
+
 * URL：BlockIdが付くとかをまとめる
 * [ブロック処理（Blocksプラグイン）](https://github.com/NetCommons3/Blocks#blocks)
 * [日時処理(Utility.NetCommonsTime)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsTime.md#netcommonstime)
@@ -53,10 +66,9 @@
 * [カテゴリー(Categoriesプラグイン)](https://github.com/NetCommons3/Categories#categories)
 * [イイネ！ヤダネ！(Likesプラグイン)](https://github.com/NetCommons3/Likes#likes)
 * [権限判定（NetCommons.PermissionComponent）](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/PermissionComponent.md#permissioncomponent)
-* [多言語対応について](https://github.com/NetCommons3/NetCommons3/wiki/多言語対応について)
-* [バリデーションについて](https://github.com/NetCommons3/NetCommons3/wiki/バリデーションについて)
-* [デバッグについて](https://github.com/NetCommons3/NetCommons3/wiki/デバッグ)
-* [ページ制御](https://github.com/NetCommons3/NetCommons3/wiki/ページ制御)
+
+### 共通プラグイン詳細
+
 * モデル
     * [スーパークラス(NetCommons.NetCommonsAppModel)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsAppModel.md#netcommonsappmodel)
 * ビヘイビア
