@@ -49,7 +49,7 @@
 
 * [ERD](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
 
-### 資料
+### 補足説明
 
 * [多言語対応について](https://github.com/NetCommons3/NetCommons3/wiki/多言語対応について)
 * [バリデーションについて](https://github.com/NetCommons3/NetCommons3/wiki/バリデーションについて)
