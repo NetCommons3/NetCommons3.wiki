@@ -37,6 +37,7 @@
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
+    * [Issuesの利用](https://github.com/NetCommons3/NetCommons3/wiki/Issuesの利用)
     * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
 
 ## 単体テスト
