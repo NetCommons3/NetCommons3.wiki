@@ -7,7 +7,7 @@
 
 * DocComment  
     メソッドへのDocCommentでも必ず行頭から始める。<br>
-    PHP StormのReformat Codeするとインデントされちゃうので、Reformat Codeしたらインデント削除必用。
+    PHP StormのReformat Codeするとインデントされるので、Reformat Codeしたらインデント削除必用。
 
     Cmd+R（置換）で Regxにチェック入れて  
 
