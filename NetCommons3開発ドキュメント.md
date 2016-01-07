@@ -68,6 +68,7 @@
 * [カテゴリー(Categoriesプラグイン)](https://github.com/NetCommons3/Categories#categories)
 * [イイネ！ヤダネ！(Likesプラグイン)](https://github.com/NetCommons3/Likes#likes)
 * [権限判定（NetCommons.PermissionComponent）](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/PermissionComponent.md#permissioncomponent)
+* [ファイル処理（Filesプラグイン）](https://github.com/NetCommons3/Files)
 
 ### 共通プラグイン詳細
 
@@ -80,6 +81,7 @@
     * [Blocks.BlockRolePermissionBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Blocks/BlockRolePermissionBehavior.md)
     * [Likes.LikeBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Likes/LikeBehavior.md)
     * [NetCommons.OriginalKeyBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/OriginalKeyBehavior.md)
+
 * コントローラー
 * コンポーネント
     * [Blocks.BlockTabsComponent](https://github.com/NetCommons3/Blocks/wiki#タブ)
