@@ -40,6 +40,7 @@
     * [Issuesの利用](https://github.com/NetCommons3/NetCommons3/wiki/Issuesの利用)
     * [レビュールール](https://github.com/NetCommons3/NetCommons3/wiki/レビュールール)
     * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
+    * [DB定義の決め](https://github.com/NetCommons3/NetCommons3/wiki/DB定義の決め)
 
 ## 単体テスト
 * [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
