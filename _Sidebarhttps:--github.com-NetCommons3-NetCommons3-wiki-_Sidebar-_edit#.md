@@ -4,6 +4,7 @@
     * [Issuesの利用](/NetCommons3/NetCommons3/wiki/Issuesの利用)<br>
     * [レビュールール](https://github.com/NetCommons3/NetCommons3/wiki/レビュールール)
     * [PHPMDの利用](/NetCommons3/NetCommons3/wiki/PHPMDの利用)<br>
+    * [DB定義の決め](https://github.com/NetCommons3/NetCommons3/wiki/DB定義の決め)
 * [単体テスト](/NetCommons3/NetCommons3/wiki/単体テスト)<br>
 * [Tips](/NetCommons3/NetCommons3/wiki/NetCommons3開発ドキュメント#tips)
 * [Wikiメモ](/NetCommons3/NetCommons3/wiki/Wikiメモ)<br>
