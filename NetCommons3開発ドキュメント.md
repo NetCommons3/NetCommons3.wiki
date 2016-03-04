@@ -59,6 +59,7 @@
 * [デバッグについて](https://github.com/NetCommons3/NetCommons3/wiki/デバッグ)
 * [ページ制御](https://github.com/NetCommons3/NetCommons3/wiki/ページ制御)
 * URL：BlockIdが付くとかをまとめる
+* [DBの日時](https://github.com/NetCommons3/NetCommons3/wiki/DBの日時)
 
 ### 共通プラグイン
 
