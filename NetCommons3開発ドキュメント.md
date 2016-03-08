@@ -118,6 +118,7 @@
 * [vagrant up でAuthentication failure. Retrying...](https://github.com/NetCommons3/NetCommons3/wiki/vagrant up でAuthentication failure. Retrying...)
 * [コーディングTips](https://github.com/NetCommons3/NetCommons3/wiki/コーディングTips)
 * [NetCommonsプラグイン開発Tips](https://github.com/NetCommons3/NetCommons3/wiki/NetCommonsプラグイン開発Tips)
+* [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
 
 ## 用語集
 * ボックス
