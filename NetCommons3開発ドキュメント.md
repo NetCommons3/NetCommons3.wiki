@@ -59,7 +59,9 @@
 * [デバッグについて](https://github.com/NetCommons3/NetCommons3/wiki/デバッグ)
 * [ページ制御](https://github.com/NetCommons3/NetCommons3/wiki/ページ制御)
 * URL：BlockIdが付くとかをまとめる
-* [DBの日時](https://github.com/NetCommons3/NetCommons3/wiki/DBの日時)
+* DB
+    * [DBの日時](https://github.com/NetCommons3/NetCommons3/wiki/DBの日時)
+    * [DefaultRolePermission](https://github.com/NetCommons3/NetCommons3/wiki/DefaultRolePermission)
 
 ### 共通プラグイン
 
