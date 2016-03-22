@@ -13,8 +13,7 @@ https://github.com/github/git-lfs#getting-started
 Git LFS requires Git v1.8.2 or higher.<br>
 で<br>
 現状<br>
-$ git --version
+$ git --version<br>
 git version 1.7.9.5
 
 手間がかかりそうなので、保留。
-
