@@ -124,6 +124,7 @@
 * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
 * [GitHubのファイルサイズ制限](https://github.com/NetCommons3/NetCommons3/wiki/GitHubのファイルサイズ制限)
 * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
+* [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag for Ubuntu 12.04 LTS インストール手順)
 
 ## 用語集
 * ボックス
