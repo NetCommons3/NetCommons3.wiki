@@ -74,6 +74,9 @@
 * [イイネ！ヤダネ！(Likesプラグイン)](https://github.com/NetCommons3/Likes#likes)
 * [権限判定（NetCommons.PermissionComponent）](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/PermissionComponent.md#permissioncomponent)
 * [ファイル処理（Filesプラグイン）](https://github.com/NetCommons3/Files)
+* [メール処理（Mailsプラグイン）](https://github.com/NetCommons3/Mails)
+  * [phpdoc](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Mails/)
+  * [メール組み込み](https://github.com/NetCommons3/NetCommons3/wiki/メール組み込み)
 
 ### 共通プラグイン詳細
 
