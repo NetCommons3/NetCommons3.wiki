@@ -67,6 +67,8 @@
 ### 共通プラグイン
 
 * [ブロック処理（Blocksプラグイン）](https://github.com/NetCommons3/Blocks#blocks)
+  * [phpdoc](https://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/)
+  * [blockSetting組み込み](https://github.com/NetCommons3/NetCommons3/wiki/blockSetting組み込み)
 * [日時処理(Utility.NetCommonsTime)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsTime.md#netcommonstime)
 * [画像認証(VisualCaptchaプラグイン)](https://github.com/NetCommons3/VisualCaptcha#visualcaptcha)
 * [認証キー(AuthorizationKeysプラグイン)](https://github.com/NetCommons3/AuthorizationKeys#authorizationkeys)
