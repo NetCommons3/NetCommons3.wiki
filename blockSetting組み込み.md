@@ -7,7 +7,7 @@
 
 ## 組み込み参考
 
-#### App::uses()設定
+### App::uses()設定
 
 以下の２つを設定します
 
@@ -16,7 +16,7 @@
 
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Model/BlogSetting.php#L14-L15
 
-#### BlockBaseModel 組み込み
+### BlockBaseModel 組み込み
 
 組込み後、各プラグイン側のBlockSettingテーブルは不要になるため、$useTable = false にします。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Model/BlogSetting.php#L30
@@ -24,7 +24,7 @@ https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454
 useTable = falseでsaveすると必ずfalseになるので、throwしないように修正します。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Model/BlogSetting.php#L85-L86
 
-#### BlockSettingBehavior組み込み
+### BlockSettingBehavior組み込み
 
 BehaviorのSettingは各プラグインで必要なものを設定します。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Model/BlogSetting.php#L46-L53
@@ -35,18 +35,18 @@ https://github.com/NetCommons3/Blocks/blob/7dd3322cacf1def69c8307cd1f5bdbb60d553
 プラグイン独自の値も指定できます。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Model/BlogSetting.php#L52
 
-#### BlockSettingデータの取得
+### BlockSettingデータの取得
 
 BlockSettingBehavior::getBlockSetting() で取得します。データが無ければ、新規作成データを取得します
 https://github.com/NetCommons3/Blocks/blob/7dd3322cacf1def69c8307cd1f5bdbb60d553a2e/Model/Behavior/BlockSettingBehavior.php#L154
 
-#### BlockSettingデータの保存
+### BlockSettingデータの保存
 
 beforeValidate(), beforeSave()で自動的に行います。
 https://github.com/NetCommons3/Blocks/blob/7dd3322cacf1def69c8307cd1f5bdbb60d553a2e/Model/Behavior/BlockSettingBehavior.php#L84
 https://github.com/NetCommons3/Blocks/blob/7dd3322cacf1def69c8307cd1f5bdbb60d553a2e/Model/Behavior/BlockSettingBehavior.php#L96
 
-#### BlockSettingデータの初期値
+### BlockSettingデータの初期値
 
 DBに持ちます。
 マイグレーションで各プラグイン毎の初期値をセットします。
@@ -72,7 +72,7 @@ https://github.com/NetCommons3/Links/tree/4146a035b5247c60d232bd966ba399ce956304
 
 ## テスト参考
 
-#### テストデータ
+### テストデータ
 
 BlockSettingFixture を継承して作成できます。
 $pluginKeyに、各プラグインのキーを設定します。
@@ -85,7 +85,7 @@ https://github.com/NetCommons3/Links/blob/4146a035b5247c60d232bd966ba399ce956304
 例）Blogsプラグイン
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Test/Fixture/BlockSettingForBlogFixture.php#L45
 
-#### BlockSettingBehaviorのfind
+### BlockSettingBehaviorのfind
 
 BlockSettingBehaviorのfind等で、下記Currentの値を参照しています。
 テスト実行前にCurrentに値をセットしてください。
@@ -98,7 +98,7 @@ BlockSettingBehaviorのfind等で、下記Currentの値を参照しています�
 ```
 https://github.com/NetCommons3/Blogs/blob/953d31ec4fe577f13d8bef9363a3f51b5718ba14/Test/Case/Model/BlogSetting/GetBlogSettingTest.php#L68-L71
 
-#### saveの例外テスト
+### saveの例外テスト
 
 BlockSettingBehaviorのsaveMany()で例外を出す事で実現できます。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Test/Case/Model/BlogSetting/SaveBlogSettingTest.php#L130
