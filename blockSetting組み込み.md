@@ -5,9 +5,7 @@
   * BlockBaseModelを継承
   * $actAs指定(Blocks.BlockSetting)
 
-## 【参考】
-
-### 組み込み
+## 組み込み参考
 
 #### App::uses()設定
 
@@ -72,7 +70,7 @@ Room.need_approval（ルーム承認する）によって、値が決まるた�
 https://github.com/NetCommons3/Links/blob/4146a035b5247c60d232bd966ba399ce95630418/Model/LinkSetting.php#L44-L46
 https://github.com/NetCommons3/Links/tree/4146a035b5247c60d232bd966ba399ce95630418/Config/Migration
 
-### テスト
+## テスト参考
 
 #### テストデータ
 
@@ -87,7 +85,7 @@ https://github.com/NetCommons3/Links/blob/4146a035b5247c60d232bd966ba399ce956304
 例）Blogsプラグイン
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Test/Fixture/BlockSettingForBlogFixture.php#L45
 
-#### テスト参考 - BlockSettingBehaviorのfind
+#### BlockSettingBehaviorのfind
 
 BlockSettingBehaviorのfind等で、下記Currentの値を参照しています。
 テスト実行前にCurrentに値をセットしてください。
@@ -100,7 +98,7 @@ BlockSettingBehaviorのfind等で、下記Currentの値を参照しています�
 ```
 https://github.com/NetCommons3/Blogs/blob/953d31ec4fe577f13d8bef9363a3f51b5718ba14/Test/Case/Model/BlogSetting/GetBlogSettingTest.php#L68-L71
 
-#### テスト参考 - saveの例外テスト
+#### saveの例外テスト
 
 BlockSettingBehaviorのsaveMany()で例外を出す事で実現できます。
 https://github.com/NetCommons3/Blogs/blob/8fe786edae05c6466ee8ca4a2cb49601ca4454bc/Test/Case/Model/BlogSetting/SaveBlogSettingTest.php#L130
