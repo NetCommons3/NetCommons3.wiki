@@ -1,11 +1,16 @@
-### 組み込む機能
+## 組み込む機能
 
 1. モデル(各プラグインのブロックSettingモデルで下記を記述する)
   * $useTable = false;
   * BlockBaseModelを継承
   * $actAs指定(Blocks.BlockSetting)
 
-## 組み込み参考
+## 参考プラグイン
+
+* 通常：Blogs https://github.com/NetCommons3/Blogs
+* アンケートベース：アンケート https://github.com/NetCommons3/Questionnaires
+
+## 組み込み詳細
 
 ### App::uses()設定
 
