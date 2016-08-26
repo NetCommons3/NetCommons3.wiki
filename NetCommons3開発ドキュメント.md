@@ -131,7 +131,10 @@
 * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
 * [GitHubのファイルサイズ制限](https://github.com/NetCommons3/NetCommons3/wiki/GitHubのファイルサイズ制限)
 * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
-* [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag for Ubuntu 12.04 LTS インストール手順)
+* 動画
+  * [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag for Ubuntu 12.04 LTS インストール手順)
+  * [（編集長以上が使える）ダウンロードリンクを使用しないカスタマイズ](https://github.com/NetCommons3/Videos/blob/e504a75e4d92caaadff15bcffe8581d8459bc573/Controller/VideosController.php#L40)
+  * [動画の傾き自動調整カスタマイズ：最新のFFMpegをビルドして、FFMPEG_PATH、FFMPEG_OPTIONを書き換える](https://github.com/NetCommons3/Videos/blob/e504a75e4d92caaadff15bcffe8581d8459bc573/Model/Video.php#L82)
 
 ## 用語集
 * ボックス
