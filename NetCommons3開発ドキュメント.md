@@ -80,7 +80,7 @@
   * [phpdoc](https://netcommons3.github.io/NetCommons3Docs/phpdoc/Mails/)
   * [メール組み込み](https://github.com/NetCommons3/NetCommons3/wiki/メール組み込み)
   * [自動セットする埋め込みタグ一覧](https://netcommons3.github.io/NetCommons3Docs/phpdoc/Mails/classes/NetCommonsMailAssignTag.html)
-
+  * [メールのcron設定](https://github.com/NetCommons3/Mails#メールのcron設定)
 
 ### 共通プラグイン詳細
 
