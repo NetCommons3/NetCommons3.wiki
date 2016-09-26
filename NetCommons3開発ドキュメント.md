@@ -50,7 +50,8 @@
 
 ### DB設計
 
-* [ERD](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
+* [ERD.png](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/reference/nc3ERD.png)
+* [ERD.mwb](https://github.com/NetCommons3/NetCommons3Docs/blob/master/sphinx/source/ERD/nc3.mwb)
 
 ### 補足説明
 
