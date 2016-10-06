@@ -21,10 +21,10 @@
     * AngularJS
 * 開発ツール
     * Bootstrap
-    * PHPUnit
-    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
-    * PHP_CodeSniffer
-    * PHPCPD
+    * PHPUnit ...自動ユニットテスト
+    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)  ...一般的なコーディング作法のチェッカ
+    * PHP_CodeSniffer ...コーディング規約チェッカ
+    * PHPCPD ...コピペディテクタ
     * phpDocumentor2
     * composer
     * bower
