@@ -15,7 +15,7 @@
     * Apache
     * PHP
     * Mysql
-    * Mroonga
+    * ~~Mroonga~~
 * フレームワーク
     * CakePHP
     * AngularJS
@@ -30,10 +30,10 @@
     * bower　　　...JavaScript等の依存管理ツール
 * 外部サービス
     * Packagist　　　...composerのメインリポジトリ
-    * TravisCI
+    * TravisCI　　　...Githubと連動してテスト実行
     * Coverall　　　...カバレッジ表示
     * VersionEye（何？）
-    * Jenkins（いる？）
+    * ~~Jenkins（いる？）~~
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
