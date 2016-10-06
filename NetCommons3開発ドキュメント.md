@@ -20,18 +20,18 @@
     * CakePHP
     * AngularJS
 * 開発ツール
-    * Bootstrap ...デザインテンプレート
-    * PHPUnit ...テストコードによるユニットテスト
-    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)  ...一般的なコーディング作法のチェッカ
-    * PHP_CodeSniffer ...コーディング規約チェッカ
-    * PHPCPD ...コピペディテクタ
-    * phpDocumentor2 ...ソースコードからドキュメント生成
-    * composer ...PHPの依存管理ツール
-    * bower ...JavaScript等の依存管理ツール
+    * Bootstrap　　　...デザインテンプレート
+    * PHPUnit　　　...テストコードによるユニットテスト
+    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　　　...一般的なコーディング作法のチェッカ
+    * PHP_CodeSniffer　　　...コーディング規約チェッカ
+    * PHPCPD　　　...コピペディテクタ
+    * phpDocumentor2　　　...ソースコードからドキュメント生成
+    * composer　　　...PHPの依存管理ツール
+    * bower　　　...JavaScript等の依存管理ツール
 * 外部サービス
-    * Packagist ...composerのメインリポジトリ
+    * Packagist　　　...composerのメインリポジトリ
     * TravisCI
-    * Coverall ...カバレッジ表示
+    * Coverall　　　...カバレッジ表示
     * VersionEye（何？）
     * Jenkins（いる？）
 
