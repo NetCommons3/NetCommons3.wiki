@@ -15,25 +15,31 @@
     * Apache
     * PHP
     * Mysql
-    * ~~Mroonga~~
 * フレームワーク
     * CakePHP
     * AngularJS
-* 開発ツール
     * Bootstrap　　　...デザインテンプレート
-    * PHPUnit　　　...テストコードによるユニットテスト
-    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　　　...一般的なコーディング作法のチェッカ
-    * PHP_CodeSniffer　　　...コーディング規約チェッカ
-    * PHPCPD　　　...コピペディテクタ
-    * phpDocumentor2　　　...ソースコードからドキュメント生成
-    * composer　　　...PHPの依存管理ツール
-    * bower　　　...JavaScript等の依存管理ツール
-* 外部サービス
-    * Packagist　　　...composerのメインリポジトリ
-    * TravisCI　　　...Githubと連動してテスト実行
-    * Coverall　　　...カバレッジ表示
-    * VersionEye（何？）
-    * ~~Jenkins（いる？）~~
+
+### 開発ツール
+
+| 開発ツール | 概要 |
+|---|---|
+|PHPUnit|テストコードによるユニットテスト|
+|[PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　|一般的なコーディング作法のチェッカ|
+|PHP_CodeSniffer|コーディング規約チェッカ|
+|PHPCPD|コピペディテクタ|
+|phpDocumentor2|ソースコードからドキュメント生成|
+|composer|PHPの依存管理ツール|
+|bower|JavaScript等の依存管理ツール|
+
+### 外部サービス
+
+| 外部サービス | 概要 |
+|---|---|
+|Packagist|composerのメインリポジトリ|
+|TravisCI|Githubと連動してテスト実行|
+|Coverall|TravisCIと連動してカバレッジ表示|
+|VersionEye|Githubと連動してバージョン古くなってないかチェック|
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
