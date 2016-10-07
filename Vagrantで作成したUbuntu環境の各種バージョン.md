@@ -1,3 +1,22 @@
+|ソフト|バージョン|
+|---|---|
+|Ubuntu|12.04 LTS|
+|PHP|5.5.30-1|
+|mysql|5.5.46|
+|Apache|2.4.16|
+|Composer|1.2.1|
+|node.js|0.10.41|
+|bower|1.7.0|
+|PHPMD|2.4.3|
+|PHP_CodeSniffer|1.5.6|
+|phpDocumentor|2.8.5|
+|phpcpd|2.0.4|
+|PHPUnit|3.7.38|
+
+(2016年10月7日時点)
+
+## 詳細
+
 ```
 Welcome to Ubuntu 12.04 LTS (GNU/Linux 3.2.0-23-generic x86_64)
 
@@ -29,6 +48,9 @@ PHPMD 2.4.3
 
 # /var/www/app/vendors/bin/phpcs --version
 PHP_CodeSniffer version 1.5.6 (stable) by Squiz (http://www.squiz.net)
+
+# /var/www/app/vendors/bin/phpdoc --version
+phpDocumentor version 2.8.5
 
 # /var/www/app/vendors/bin/phpcpd --version
 phpcpd 2.0.4 by Sebastian Bergmann.
