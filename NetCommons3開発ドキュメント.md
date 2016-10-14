@@ -90,6 +90,7 @@
   * [メールのcron設定](https://github.com/NetCommons3/NetCommons3/wiki/メールのcron設定)
 * [コンテンツコメント（ContentCommentsプラグイン）](https://github.com/NetCommons3/ContentComments)
   * [phpdoc](https://netcommons3.github.io/NetCommons3Docs/phpdoc/ContentComments/)
+  * [コンテンツコメント組み込み](https://github.com/NetCommons3/ContentComments#概要)
 
 ### 共通プラグイン詳細
 
