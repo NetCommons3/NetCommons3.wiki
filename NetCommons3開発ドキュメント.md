@@ -25,10 +25,11 @@
 | 開発ツール | 概要 |
 |---|---|
 |[PHPUnit](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)|テストコードによるユニットテスト|
+|PHP_CodeSniffer|phpコーディング規約チェッカ|
 |[PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　|一般的なコーディング作法のチェッカ|
-|PHP_CodeSniffer|コーディング規約チェッカ|
 |PHPCPD|コピペディテクタ|
 |phpDocumentor2|ソースコードからドキュメント生成|
+|Closure Linter|JavaScriptコーディング規約チェッカ|
 |composer|PHPの依存管理ツール|
 |bower|JavaScript等の依存管理ツール|
 
@@ -39,14 +40,19 @@
 |Packagist|composerのメインリポジトリ|
 |TravisCI|Githubと連動してテスト実行|
 |Coverall|TravisCIと連動してカバレッジ表示|
-|VersionEye|Githubと連動してバージョン古くなってないかチェック|
+|VersionEye|Githubと連動して利用ライブラリが古いかチェック|
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
     * [Issuesの利用](https://github.com/NetCommons3/NetCommons3/wiki/Issuesの利用)
     * [レビュールール](https://github.com/NetCommons3/NetCommons3/wiki/レビュールール)
-    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
     * [DB定義の決め](https://github.com/NetCommons3/NetCommons3/wiki/DB定義の決め)
+* チェッカ
+    * PHP_CodeSniffer
+    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
+    * PHPCPD
+    * phpDocumentor2
+    * Closure Linter
 
 ## 単体テスト
 * [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
