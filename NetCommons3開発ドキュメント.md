@@ -41,9 +41,9 @@
 | 外部サービス | 概要 |
 |---|---|
 |Packagist|composerのメインリポジトリ|
-|TravisCI|Githubと連動してテスト実行|
-|Coverall|TravisCIと連動してカバレッジ表示|
-|VersionEye|Githubと連動して利用ライブラリが古いかチェック|
+|TravisCI|Githubと連動したテスト実行|
+|Coverall|TravisCIと連動したカバレッジ表示|
+|VersionEye|Githubと連動した古い利用ライブラリのチェック|
 
 ## 開発ルール
 * [開発ルール](https://github.com/NetCommons3/NetCommons3/wiki/開発ルール)
