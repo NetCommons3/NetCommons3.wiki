@@ -2,7 +2,7 @@
 <p>MySQL Workbenchは、Oracle社製のDB編集ツールで、アカウント登録すれば誰でも利用することができます。</p>
 <h3>・ERDのサンプルイメージ</h3>
 <p>
-<a href="https://raw.githubusercontent.com/NetCommons3/NetCommons3Docs/gh-pages/sphinx/source/reference/nc3ERD.png" target="_blank"><img class="img-responsive nc3-img undefined" src="https://github.com/NetCommons3/NetCommons3/wiki/images/erd/erd_sample.png" alt="" />
+<a href="https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/ERD/nc3ERD.png" target="_blank"><img class="img-responsive nc3-img undefined" src="https://github.com/NetCommons3/NetCommons3/wiki/images/erd/erd_sample.png" alt="" />
 </a>
 </p>
 <h3>・MySQL Workbenchは以下からダウンロードできます。（要アカウント登録）</h3>
