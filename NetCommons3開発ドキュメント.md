@@ -16,9 +16,9 @@
     * PHP
     * Mysql
 * フレームワーク
-    * CakePHP
-    * AngularJS
-    * Bootstrap　　　...デザインテンプレート
+    * CakePHP 2.x
+    * AngularJS 1.x
+    * Bootstrap 3.x　　　...デザインテンプレート
 
 ### 開発ツール
 
