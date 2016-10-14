@@ -16,9 +16,9 @@
     * PHP
     * Mysql
 * フレームワーク
-    * CakePHP 2.x
-    * AngularJS 1.x
-    * Bootstrap 3.x　　　...デザインテンプレート
+    * CakePHP2.x
+    * AngularJS1.x
+    * Bootstrap3.x　　　...デザインテンプレート
 
 ### 開発ツール
 
@@ -134,7 +134,7 @@
   * [windows-updateでvagrant-upエラー](https://github.com/NetCommons3/NetCommons3/wiki/windows-updateでvagrant-upエラー)
   * [VagrantとVBoxの関係が切れた](https://github.com/NetCommons3/NetCommons3/wiki/VagrantとVBoxの関係が切れた)
   * [vagrant up でAuthentication failure. Retrying...](https://github.com/NetCommons3/NetCommons3/wiki/vagrant up でAuthentication failure. Retrying...)
-  * [Vagrantで作成したUbuntu環境の各種バージョン](https://github.com/NetCommons3/NetCommons3/wiki/Vagrantで作成したUbuntu環境の
+  * [Vagrantで作成したUbuntu環境の各種バージョン](https://github.com/NetCommons3/NetCommons3/wiki/VVagrantで作成したUbuntu環境の各種バージョン)
 * [コーディングTips](https://github.com/NetCommons3/NetCommons3/wiki/コーディングTips)
 * [NetCommonsプラグイン開発Tips](https://github.com/NetCommons3/NetCommons3/wiki/NetCommonsプラグイン開発Tips)
 * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
