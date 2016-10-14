@@ -65,7 +65,7 @@
 
 ### DB設計
 
-* [ERD.png](https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/reference/nc3ERD.png)
+* [ERD.png](https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/ERD/nc3ERD.png)
 * [ERD.mwb](https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/ERD/nc3.mwb)
     * [ERD.mwbの参照手順](https://github.com/NetCommons3/NetCommons3/wiki/ERD.mwbの参照手順)
 
