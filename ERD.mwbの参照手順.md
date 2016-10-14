@@ -1,6 +1,6 @@
 <p>NetCommons3ではERD（Entity Relationship Diagram, ER図, データベース設計図）の作成にMySQL Workbenchを利用しています。</p>
 <p>MySQL Workbenchは、Oracle社製のDB編集ツールで、アカウント登録すれば誰でも利用することができます。</p>
-<h3><br />・ERDのサンプルイメージ</h3>
+<h3>・ERDのサンプルイメージ</h3>
 <p><img class="img-responsive nc3-img undefined" src="https://netcommons3.jp/wysiwyg/image/download/12/22/big" alt="" /><span style="font-size: 8pt;"><a href="https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/reference/nc3ERD.png" target="_blank">https://github.com/NetCommons3/NetCommons3Docs/blob/gh-pages/sphinx/source/reference/nc3ERD.png</a></span></p>
 <h3>・MySQL Workbenchは以下からダウンロードできます。（要アカウント登録）</h3>
 <p><a href="http://dev.mysql.com/downloads/workbench/" target="_blank">http://dev.mysql.com/downloads/workbench/</a></p>
