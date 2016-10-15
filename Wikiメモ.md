@@ -34,6 +34,15 @@ Migrationとかは実行後消した。
 HTMLの表示ができました！<br>
 https://github.com/NetCommons3/NetCommons3/issues/121
 
+### wikiについて要調査
+* Homeのページって絶対トップに来ちゃう？？
+* タイトルに「-」が使えない。
+* タイトルに「*」使うとCloneで文字化けする。
+* 章立ての番号とリンク先ページタイトルを合わせるのが、大変そう  
+　採番はやめる？？？  
+    SideBarのPagesにある順番もローマ数字がアルファベットなのでそろわない。。。
+　　→採番やめた
+
 ### 使用画像と画像元ネタ
 
 * NetCommons3Docsのページレイアウト画像と元ファイルは、NetCommons3/wikiに移動しました。
@@ -46,14 +55,3 @@ https://github.com/NetCommons3/NetCommons3/wiki/resource/pagelayout/ページ構
 ```
 $ git clone https://github.com/NetCommons3/NetCommons3.wiki.git
 ```
-
-
-
-### wikiについて要調査
-* Homeのページって絶対トップに来ちゃう？？
-* タイトルに「-」が使えない。
-* タイトルに「*」使うとCloneで文字化けする。
-* 章立ての番号とリンク先ページタイトルを合わせるのが、大変そう  
-　採番はやめる？？？  
-    SideBarのPagesにある順番もローマ数字がアルファベットなのでそろわない。。。
-　　→採番やめた
