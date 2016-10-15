@@ -38,7 +38,7 @@
 
 | 開発ツール | 概要 |
 |---|---|
-|[MySQL Workbench](https://github.com/NetCommons3/NetCommons3/wiki/MySQLWorkbench)|DB参照, ERD参照|
+|[MySQL Workbench](https://github.com/NetCommons3/NetCommons3/wiki/MySQLWorkbenchでDB参照)|DB参照, ERD参照|
 
 ### 外部サービス
 
