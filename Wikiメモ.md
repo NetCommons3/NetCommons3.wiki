@@ -34,6 +34,20 @@ Migrationとかは実行後消した。
 HTMLの表示ができました！<br>
 https://github.com/NetCommons3/NetCommons3/issues/121
 
+### 使用画像と画像元ネタ
+
+* NetCommons3Docsのページレイアウト画像と元ファイルは、NetCommons3/wikiに移動しました。
+https://github.com/NetCommons3/NetCommons3/wiki/images/pagelayout/PageLayout001.png
+https://github.com/NetCommons3/NetCommons3/wiki/images/pagelayout/PageLayout002.png
+https://github.com/NetCommons3/NetCommons3/wiki/images/pagelayout/PageLayout003.png
+https://github.com/NetCommons3/NetCommons3/wiki/resource/pagelayout/ページ構成画像元ネタ.pptx
+
+* NetCommons3.wikiリポジトリは、下記でcloneできます。
+```
+$ git clone https://github.com/NetCommons3/NetCommons3.wiki.git
+```
+
+
 
 ### wikiについて要調査
 * Homeのページって絶対トップに来ちゃう？？
