@@ -22,7 +22,12 @@
 
 ### 開発ツール
 
-| 開発ツール | 概要 |
+| 依存管理ツール | 概要 |
+|---|---|
+|composer|PHPの依存管理ツール|
+|bower|JavaScript等の依存管理ツール|
+
+| チェッカ等 | 概要 |
 |---|---|
 |[PHPUnit](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)|テストコードによるユニットテスト|
 |PHP_CodeSniffer|phpコーディング規約チェッカ|
@@ -31,10 +36,9 @@
 |phpDocumentor2|ソースコードからドキュメント生成|
 |Closure Linter|JavaScriptコーディング規約チェッカ|
 
-| 依存管理ツール | 概要 |
+| 開発ツール | 概要 |
 |---|---|
-|composer|PHPの依存管理ツール|
-|bower|JavaScript等の依存管理ツール|
+|[MySQL Workbench](https://github.com/NetCommons3/NetCommons3/wiki/MySQLWorkbench)|DB参照, ERD参照|
 
 ### 外部サービス
 
