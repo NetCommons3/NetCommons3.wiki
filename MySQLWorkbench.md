@@ -27,5 +27,8 @@ Tablesを開くとテーブル一覧が表示します。右クリック＞Selec
 Select結果が表示されました。
 ![ERD.mwbの参照手順](https://github.com/NetCommons3/NetCommons3/wiki/images/mysql_workbench/mysql_workbench_select1-8.PNG)
 
+SQLを実行する場合、「雷」アイコンを押下します。
+![ERD.mwbの参照手順](https://github.com/NetCommons3/NetCommons3/wiki/images/mysql_workbench/mysql_workbench_select1-10.PNG)
+
 SCHEMASの下の入力欄に .(ドット)から入力してキーボード「Enter」を押すと、テーブル一覧等が絞り込みできます。
 ![ERD.mwbの参照手順](https://github.com/NetCommons3/NetCommons3/wiki/images/mysql_workbench/mysql_workbench_select1-9.PNG)
