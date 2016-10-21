@@ -107,6 +107,7 @@
   * [メール組み込み](https://github.com/NetCommons3/NetCommons3/wiki/メール組み込み)
   * [自動セットする埋め込みタグ一覧](https://netcommons3.github.io/NetCommons3Docs/phpdoc/Mails/classes/NetCommonsMailAssignTag.html)
   * [メールのcron設定](https://github.com/NetCommons3/NetCommons3/wiki/メールのcron設定)
+  * [メール通知タイミング（外部リンク）](https://docs.google.com/spreadsheets/d/1CinNbVGHD7tYI1xY4id08PzhrGDQtoNTpWbzkNTdiKs/edit?usp=sharing)
 * [コンテンツコメント（ContentCommentsプラグイン）](https://github.com/NetCommons3/ContentComments)
   * [phpdoc](https://netcommons3.github.io/NetCommons3Docs/phpdoc/ContentComments/)
   * [コンテンツコメント組み込み](https://github.com/NetCommons3/ContentComments#概要)
