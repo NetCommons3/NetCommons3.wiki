@@ -126,13 +126,13 @@
 
 * コントローラー
 * コンポーネント
-    * [Blocks.BlockTabsComponent](https://github.com/NetCommons3/Blocks/wiki#タブ) [（Wiki）](https://github.com/NetCommons3/Blocks/wiki#タブ)
-    * [Workflow.WorkflowComponent](https://github.com/NetCommons3/Workflow/wiki#コンポーネント) [（Wiki）](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
-    * [NetCommons.NetCommonsComponent](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsComponent.md)
+    * [Workflow.WorkflowComponent](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Workflow/classes/WorkflowComponent.html) [（Wiki）](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
+    * [NetCommons.NetCommonsComponent](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsComponent.html)
 * ビュー
 * ヘルパー
     * [NetCommons.DisplayNumberHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/DisplayNumberHelper.md)
     * [Workflow.WorkflowHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/WorkflowHelper.md)
+    * [Blocks.BlockTabsHelper](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockTabsHelper.html) [（Wiki）](https://github.com/NetCommons3/Blocks/wiki#タブ)
     * [Blocks.BlockRolePermissionFormHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Blocks/BlockRolePermissionFormHelper.md)
     * [Blocks.BlockFormHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Blocks/BlockFormHelper.md)
     * [NetCommons.BackToHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/BackToHelper.md)
