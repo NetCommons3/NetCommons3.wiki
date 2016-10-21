@@ -126,8 +126,8 @@
 
 * コントローラー
 * コンポーネント
-    * [Blocks.BlockTabsComponent (wiki)](https://github.com/NetCommons3/Blocks/wiki#タブ)
-    * [Workflow.WorkflowComponent (wiki)](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
+    * [Blocks.BlockTabsComponent](https://github.com/NetCommons3/Blocks/wiki#タブ) [（Wiki）](https://github.com/NetCommons3/Blocks/wiki#タブ)
+    * [Workflow.WorkflowComponent](https://github.com/NetCommons3/Workflow/wiki#コンポーネント) [（Wiki）](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
     * [NetCommons.NetCommonsComponent](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsComponent.md)
 * ビュー
 * ヘルパー
@@ -143,7 +143,7 @@
 * エレメント
     * pager
 * ライブラリ
-    * [Utility.Current (wiki)](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)  
+    * [Utility.Current](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current) [（Wiki）](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)
     * [Utility.CurrentControlPanel](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentControlPanel.md)
     * [Utility.CurrentFrame](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentFrame.md)
     * [Utility.CurrentPage](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentPage.md)
