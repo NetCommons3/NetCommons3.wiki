@@ -115,7 +115,7 @@
 ### 共通プラグイン詳細
 
 * モデル
-    * [スーパークラス(NetCommons.NetCommonsAppModel)](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsAppModel.md#netcommonsappmodel)
+    * [スーパークラス(NetCommons.NetCommonsAppModel)](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsAppModel.html)
 * ビヘイビア
     * [Blocks.BlockBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Blocks/BlockBehavior.md)
     * [Comments.CommentBehavior](https://github.com/NetCommons3/Comments/wiki#commentビヘイビア)
