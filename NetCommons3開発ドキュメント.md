@@ -144,7 +144,6 @@
     * pager
 * ライブラリ
     * [Utility.Current](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/Current.html) [（Wiki）](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)
-    * [Utility.CurrentControlPanel](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentControlPanel.md)
     * [Utility.CurrentFrame](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/CurrentFrame.html)
     * [Utility.CurrentPage](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/CurrentPage.html)
     * [Utility.NetCommonsUrl](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsUrl.html)
