@@ -118,7 +118,7 @@
     * [スーパークラス(NetCommons.NetCommonsAppModel)](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsAppModel.html)
 * ビヘイビア
     * [Blocks.BlockBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockBehavior.html)
-    * [Workflow.WorkflowCommentBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Workflow/classes/WorkflowCommentBehavior.html)
+    * [Workflow.WorkflowCommentBehavior](https://github.com/NetCommons3/Workflow/wiki#%E6%89%BF%E8%AA%8D%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E8%A1%A8%E7%A4%BAworkflowhelpercomments)
     * [Workflow.WorkflowBehavior](https://github.com/NetCommons3/Workflow/wiki#ビヘイビア)
     * [Blocks.BlockRolePermissionBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockRolePermissionBehavior.html)
     * [Likes.LikeBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Likes/classes/LikeBehavior.html)
