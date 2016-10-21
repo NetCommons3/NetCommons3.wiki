@@ -118,11 +118,11 @@
     * [スーパークラス(NetCommons.NetCommonsAppModel)](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsAppModel.html)
 * ビヘイビア
     * [Blocks.BlockBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockBehavior.html)
-    * [Comments.CommentBehavior](https://github.com/NetCommons3/Comments/wiki#commentビヘイビア)
+    * [Workflow.WorkflowCommentBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Workflow/classes/WorkflowCommentBehavior.html)
     * [Workflow.WorkflowBehavior](https://github.com/NetCommons3/Workflow/wiki#ビヘイビア)
-    * [Blocks.BlockRolePermissionBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Blocks/BlockRolePermissionBehavior.md)
-    * [Likes.LikeBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/Likes/LikeBehavior.md)
-    * [NetCommons.OriginalKeyBehavior](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/OriginalKeyBehavior.md) [（ソース）](https://github.com/NetCommons3/NetCommons/blob/master/Model/Behavior/OriginalKeyBehavior.php)
+    * [Blocks.BlockRolePermissionBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockRolePermissionBehavior.html)
+    * [Likes.LikeBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Likes/classes/LikeBehavior.html)
+    * [NetCommons.OriginalKeyBehavior](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/OriginalKeyBehavior.html) [（ソース）](https://github.com/NetCommons3/NetCommons/blob/master/Model/Behavior/OriginalKeyBehavior.php)
 
 * コントローラー
 * コンポーネント
