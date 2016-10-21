@@ -118,16 +118,16 @@
     * [スーパークラス(NetCommons.NetCommonsAppModel)](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsAppModel.html)
 * ビヘイビア
     * [Blocks.BlockBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockBehavior.html)
-    * [Workflow.WorkflowCommentBehavior](https://github.com/NetCommons3/Workflow/wiki#%E6%89%BF%E8%AA%8D%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E8%A1%A8%E7%A4%BAworkflowhelpercomments)
-    * [Workflow.WorkflowBehavior](https://github.com/NetCommons3/Workflow/wiki#ビヘイビア)
+    * [Workflow.WorkflowCommentBehavior(wiki)](https://github.com/NetCommons3/Workflow/wiki#%E6%89%BF%E8%AA%8D%E3%82%B3%E3%83%A1%E3%83%B3%E3%83%88%E3%83%AA%E3%82%B9%E3%83%88%E3%81%AE%E8%A1%A8%E7%A4%BAworkflowhelpercomments)
+    * [Workflow.WorkflowBehavior(wiki)](https://github.com/NetCommons3/Workflow/wiki#ビヘイビア)
     * [Blocks.BlockRolePermissionBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Blocks/classes/BlockRolePermissionBehavior.html)
     * [Likes.LikeBehavior](http://netcommons3.github.io/NetCommons3Docs/phpdoc/Likes/classes/LikeBehavior.html)
     * [NetCommons.OriginalKeyBehavior](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/OriginalKeyBehavior.html) [（ソース）](https://github.com/NetCommons3/NetCommons/blob/master/Model/Behavior/OriginalKeyBehavior.php)
 
 * コントローラー
 * コンポーネント
-    * [Blocks.BlockTabsComponent](https://github.com/NetCommons3/Blocks/wiki#タブ)
-    * [Workflow.WorkflowComponent](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
+    * [Blocks.BlockTabsComponent(wiki)](https://github.com/NetCommons3/Blocks/wiki#タブ)
+    * [Workflow.WorkflowComponent(wiki)](https://github.com/NetCommons3/Workflow/wiki#コンポーネント)
     * [NetCommons.NetCommonsComponent](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsComponent.md)
 * ビュー
 * ヘルパー
@@ -143,7 +143,7 @@
 * エレメント
     * pager
 * ライブラリ
-    * [Utility.Current](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)  
+    * [Utility.Current(wiki)](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)  
     * [Utility.CurrentControlPanel](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentControlPanel.md)
     * [Utility.CurrentFrame](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentFrame.md)
     * [Utility.CurrentPage](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentPage.md)
