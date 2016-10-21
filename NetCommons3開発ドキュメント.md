@@ -143,11 +143,11 @@
 * エレメント
     * pager
 * ライブラリ
-    * [Utility.Current](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current) [（Wiki）](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)
+    * [Utility.Current](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/Current.html) [（Wiki）](https://github.com/NetCommons3/NetCommons3/wiki/Utility.Current)
     * [Utility.CurrentControlPanel](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentControlPanel.md)
-    * [Utility.CurrentFrame](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentFrame.md)
-    * [Utility.CurrentPage](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/CurrentPage.md)
-    * [Utility.NetCommonsUrl](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsUrl.md)
+    * [Utility.CurrentFrame](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/CurrentFrame.html)
+    * [Utility.CurrentPage](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/CurrentPage.html)
+    * [Utility.NetCommonsUrl](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsUrl.html)
 
 ### その他プラグイン
 * [その他プラグイン一覧 (NetCommons3Docs/phpdocMd/)](https://github.com/NetCommons3/NetCommons3Docs/tree/master/phpdocMd)
