@@ -139,7 +139,7 @@
     * [NetCommons.ButtonHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/ButtonHelper.md)
     * [NetCommons.NetCommonsFormHelper](https://github.com/NetCommons3/NetCommons3/wiki/NetCommons.NetCommonsFormHelper)
     * [NetCommons.NetCommonsHtmlHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/NetCommonsHtmlHelper.md)
-    * [日時フォーマット用 NetCommons.DateHelper](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/DateHelper.md)
+    * [NetCommons.DateHelper 日時フォーマット用 ](https://github.com/NetCommons3/NetCommons3Docs/blob/master/phpdocMd/NetCommons/DateHelper.md)
 * エレメント
     * pager
 * ライブラリ
