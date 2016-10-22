@@ -219,6 +219,7 @@
 * [NetCommonsプラグイン開発Tips](https://github.com/NetCommons3/NetCommons3/wiki/NetCommonsプラグイン開発Tips)
 * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
 * [GitHubのファイルサイズ制限](https://github.com/NetCommons3/NetCommons3/wiki/GitHubのファイルサイズ制限)
+* [GitHubカンニング・ペーパー - GitやGitHubの隠された機能やよく知られていない機能の一覧(外部リンク)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
 * 動画
   * [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag for Ubuntu 12.04 LTS インストール手順)
