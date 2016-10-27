@@ -223,6 +223,7 @@
 * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
 * 動画
   * [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag for Ubuntu 12.04 LTS インストール手順)
+  * [ffmpag最新版をほぼ全自動ビルドしてインストール。Ubuntu, CentOS対応(外部リンク)](http://www.jifu-labo.net/2015/09/ffmpeg_build/)
   * [（編集長以上が使える）ダウンロードリンクを使用しないカスタマイズ](https://github.com/NetCommons3/Videos/blob/e504a75e4d92caaadff15bcffe8581d8459bc573/Controller/VideosController.php#L40)
  
 ## 用語集
