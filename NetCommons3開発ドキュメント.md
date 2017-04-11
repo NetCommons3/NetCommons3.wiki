@@ -84,6 +84,7 @@
     * [DBの日時](https://github.com/NetCommons3/NetCommons3/wiki/DBの日時)
     * [DefaultRolePermission](https://github.com/NetCommons3/NetCommons3/wiki/DefaultRolePermission)
 * [連続Submitの制御](https://github.com/NetCommons3/NetCommons3/wiki/連続Submitの制御)
+* [プラグイン一覧](https://github.com/NetCommons3/NetCommons3/wiki/プラグイン一覧)
 
 ### 共通プラグイン
 
