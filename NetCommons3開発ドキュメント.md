@@ -34,7 +34,7 @@
 |[PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　|一般的なコーディング作法のチェッカ|
 |PHPCPD|コピペディテクタ|
 |phpDocumentor2|ソースコードからドキュメント生成|
-|Closure Linter|JavaScriptコーディング規約チェッカ|
+|[Closure Linter](https://github.com/NetCommons3/NetCommons3/wiki/Closure-Linter)|JavaScriptコーディング規約チェッカ|
 
 | 開発ツール | 概要 |
 |---|---|
@@ -54,12 +54,6 @@
     * [Issuesの利用](https://github.com/NetCommons3/NetCommons3/wiki/Issuesの利用)
     * [レビュールール](https://github.com/NetCommons3/NetCommons3/wiki/レビュールール)
     * [DB定義の決め](https://github.com/NetCommons3/NetCommons3/wiki/DB定義の決め)
-* チェッカ等
-    * PHP_CodeSniffer
-    * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
-    * PHPCPD
-    * phpDocumentor2
-    * [Closure Linter](https://github.com/NetCommons3/NetCommons3/wiki/Closure-Linter)
 
 ## 単体テスト
 * [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
