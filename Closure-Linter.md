@@ -1,3 +1,7 @@
+### Closure Linterの使い方
+
+https://developers.google.com/closure/utilities/docs/linter_howto
+
 ### チェックコマンド
 
 ```
