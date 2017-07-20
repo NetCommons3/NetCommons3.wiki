@@ -59,7 +59,7 @@
     * [PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)
     * PHPCPD
     * phpDocumentor2
-    * Closure Linter
+    * [Closure Linter](https://github.com/NetCommons3/NetCommons3/wiki/Closure-Linter)
 
 ## 単体テスト
 * [単体テスト](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)
