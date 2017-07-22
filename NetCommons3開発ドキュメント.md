@@ -30,7 +30,7 @@
 | チェッカ等 | 概要 |
 |---|---|
 |[PHPUnit](https://github.com/NetCommons3/NetCommons3/wiki/単体テスト)|テストコードによるユニットテスト|
-|PHP_CodeSniffer|phpコーディング規約チェッカ|
+|[PHP_CodeSniffer](https://github.com/NetCommons3/NetCommons3/wiki/PHP_CodeSniffer)|phpコーディング規約チェッカ|
 |[PHPMD](https://github.com/NetCommons3/NetCommons3/wiki/PHPMDの利用)　|一般的なコーディング作法のチェッカ|
 |PHPCPD|コピペディテクタ|
 |phpDocumentor2|ソースコードからドキュメント生成|
