@@ -1,7 +1,7 @@
 ### チェックコマンド
 
 ```
-phpcs -p --extensions=php,ctp --standard=./vendors/cakephp/cakephp-codesniffer/CakePHP,tools/build/app/phpcs/NetCommons --ignore=Config/Schema
+phpcs -p --extensions=php,ctp --standard=.
 ```
 TravisCIテストで実行しているコマンドを参考にしました。
 
