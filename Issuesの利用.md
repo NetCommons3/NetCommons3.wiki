@@ -3,6 +3,7 @@
 1. [NetCommons3 Issues](https://github.com/NetCommons3/NetCommons3/issues)にあげる
 * 検討、放置等をIssue上で、もしくはもくもく会で議論する
 * 対応方法が決まり、各Pluginの対応が必要な場合は、別途対象のPlugin Issuesにあげる
+* 質問系のIssuesは解決したらクローズする。修正を伴うIssuesの場合、公式リリースに含まれたら`3.x.xリリース`ラベルを付けてクローズする。
 
 
 ##### Issuesのラベル管理について
