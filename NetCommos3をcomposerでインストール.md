@@ -27,7 +27,7 @@ $ php composer.phar install
 
 php-mcryptがインストールされてない
 
-#### 対応1
+### 対応1
 
 php-mcryptをインストール
 
@@ -56,7 +56,7 @@ Downloading (failed)    Failed to download doctrine/annotations from dist: The "
 
 php.iniでallow_url_fopen=0になっている
 
-#### 対応2
+### 対応2
 
 一時的にallow_url_fopen=1にする
 
