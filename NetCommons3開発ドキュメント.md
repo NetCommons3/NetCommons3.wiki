@@ -154,6 +154,7 @@
   * [GitHubカンニング・ペーパー - GitやGitHubの隠された機能やよく知られていない機能の一覧(外部リンク)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 * composerとbower
   * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
+  * [NetCommos3をcomposerでインストール](https://github.com/NetCommons3/NetCommons3/wiki/NetCommos3をcomposerでインストール)
 * TravisCI
   * [travisテストを早くなる、sudo false対応](https://github.com/NetCommons3/NetCommons3/issues/706)
 * Vagrant
