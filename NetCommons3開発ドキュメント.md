@@ -147,12 +147,11 @@
 ## Tips
 * [コーディングTips](https://github.com/NetCommons3/NetCommons3/wiki/コーディングTips)
 * [NetCommonsプラグイン開発Tips](https://github.com/NetCommons3/NetCommons3/wiki/NetCommonsプラグイン開発Tips)
-(https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 * CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
 * GitHub
   * [GitHubのファイルサイズ制限](https://github.com/NetCommons3/NetCommons3/wiki/GitHubのファイルサイズ制限)
-  * [GitHubカンニング・ペーパー - GitやGitHubの隠された機能やよく知られていない機能の一覧(外部リンク)]
+  * [GitHubカンニング・ペーパー - GitやGitHubの隠された機能やよく知られていない機能の一覧(外部リンク)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
 * composerとbower
   * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
 * TravisCI
