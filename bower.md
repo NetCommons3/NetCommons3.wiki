@@ -18,7 +18,7 @@ https://bower.io/#install-bower
 > $ npm install -g bower
 > ```
 
-### Node.jsインストール(CentOS7)でエラーになった時の対応
+### (CentOS7)Node.jsインストールでエラーになった時の対応
 
 #### エラーメッセージ
 
