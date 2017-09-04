@@ -1,0 +1,65 @@
+### CentOS
+
+#### 以下をインストールしておく
+
+* git
+* composer
+* bower
+* php-mcrypt
+
+#### コマンド
+
+```
+$ git clone https://github.com/NetCommons3/NetCommons3.git
+$ cd NetCommons3
+$ php composer.phar install
+```
+
+### エラー1
+
+```
+$ php composer.phar install
+
+  Problem 1
+    - Installation request for cakephp/cakephp 2.10.1 -> satisfiable by cakephp/cakephp[2.10.1].
+    - cakephp/cakephp 2.10.1 requires ext-mcrypt * -> the requested PHP extension mcrypt is missing from your system.
+```
+
+php-mcryptがインストールされてない
+
+#### 対応1
+
+php-mcryptをインストール
+
+##### CentOS7 epelリポジトリを使う場合
+
+```
+$ sudo yum install epel-release
+$ sudo yum install --enablerepo=epel libmcrypt
+$ sudo yum install --enablerepo=epel php-mcrypt
+```
+
+##### CentOS7 remi-php70リポジトリを使ってる場合
+
+```
+$ sudo rpm -ivh http://rpms.famillecollet.com/enterprise/remi-release-7.rpm
+$ sudo yum install --enablerepo=epel libmcrypt
+$ sudo yum install --enablerepo=remi-php70 php-mcrypt
+```
+
+### エラー2
+
+```
+$ php composer.phar install
+Downloading (failed)    Failed to download doctrine/annotations from dist: The "https://api.github.com/repos/doctrine/annotations/zipball/f25c8aab83e0c3e976fd7d19875f198ccf2f7535" file could not be downloaded: allow_url_fopen must be enabled in php.ini (https:// wrapper is disabled in the server configuration by allow_url_fopen=0
+```
+
+php.iniでallow_url_fopen=0になっている
+
+#### 対応2
+
+一時的にallow_url_fopen=1にする
+
+```
+$ php -d allow_url_fopen=1 composer.phar install
+```
