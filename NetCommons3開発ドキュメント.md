@@ -45,7 +45,7 @@
 | 外部サービス | 概要 |
 |---|---|
 |Packagist|composerのメインリポジトリ|
-|TravisCI|Githubと連動したテスト実行|
+|[TravisCI（外部リンク）](https://travis-ci.org/NetCommons3)|Githubと連動したテスト実行|
 |[Coverall（外部リンク）](https://coveralls.io/github/NetCommons3)|TravisCIと連動したカバレッジ表示|
 |VersionEye|Githubと連動した古い利用ライブラリのチェック|
 
