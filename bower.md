@@ -44,3 +44,24 @@ $ sudo yum install nodejs
 
 情報元：https://bugs.centos.org/view.php?id=13669&nbn=1
 
+### メインリポジトリ
+
+bowerのメインリポジトリはbowerサイトです。
+
+使うリポジトリはここで検索できます。 https://bower.io/search/
+
+`bower install`をすると、bowerサイトを見て該当バージョンをダウンロードしてきます。
+
+### ファイル説明
+
+* bower.json：bowerの定義ファイル。これを基にダウンロードしてくる
+* .bowerrc：bowerの設定ファイル。指定したディレクトリにダウンロード等、設定できる
+
+### よく使うコマンド
+
+##### // bower.jsonに記載されている内容に従って、パッケージをインストールします
+```
+$ bower install
+```
+
+
