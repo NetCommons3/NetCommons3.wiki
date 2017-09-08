@@ -63,6 +63,11 @@ bowerのメインリポジトリはbowerサイトです。
 * bower.json：定義ファイル。これを基にダウンロードしてくる
 * .bowerrc：設定ファイル。指定したディレクトリにダウンロード等、設定できる
 
+#### NetCommons3の定義ファイル
+
+* https://github.com/NetCommons3/NetCommons3/blob/master/bower.json
+* https://github.com/NetCommons3/NetCommons3/blob/master/.bowerrc
+
 ### コマンド
 
 ##### // bower.jsonに記載されている内容に従って、パッケージをインストールします
