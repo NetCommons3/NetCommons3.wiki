@@ -2,8 +2,7 @@ composerとは、PHPの依存管理ツールです。php版のyum, apt-getみた
 
 利用すると、phpライブラリのバージョンアップに伴う入れ替えが楽々です。
 
-
-### Linuxでインストール
+### インストール(Linux)
 
 https://getcomposer.org/download/
 
@@ -40,3 +39,27 @@ PHP Warning:  copy(https://getcomposer.org/installer): failed to open stream: no
 ```
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 ```
+
+### (補足)メインリポジトリ
+
+ComposerのメインリポジトリはPackagistです。<br>
+netcommons3も登録してあります。https://packagist.org/packages/netcommons/<br>
+`composer install`や`composer update`をすると、Packagistを見て該当バージョンをダウンロードしてきます。<br>
+
+### ファイル説明
+
+* composer.json：composerの定義ファイル。これを基にダウンロードしてくる
+* composer.lock：composerでダウンロードしたバージョンを記録したファイル。これを共有することで、プロジェクトのメンバーと同一バージョンをそろえる事ができる
+
+### よく使うコマンド
+
+##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
+```
+$ composer install
+```
+
+##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします
+```
+$ composer update
+```
+
