@@ -6,7 +6,7 @@ bowerはnpmコマンドを使ってインストールするため、まずnpmコ
 
 * [Node.jsインストール](#Node.jsインストール)
 * [bowerインストール](#bowerインストール)
-* [bowerのメインリポジトリ](#メインリポジトリ)
+* [bowerのメインリポジトリ](#bowerのメインリポジトリ)
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
 
@@ -50,7 +50,7 @@ $ sudo yum install nodejs
 
 情報元：https://bugs.centos.org/view.php?id=13669&nbn=1
 
-### メインリポジトリ
+### bowerのメインリポジトリ
 
 bowerのメインリポジトリはbowerサイトです。
 
