@@ -56,6 +56,11 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 * composer.json：composerの定義ファイル。これを基にダウンロードしてくる
 * composer.lock：composerでダウンロードしたバージョンを記録したファイル。これを共有することで、プロジェクトのメンバーと同一バージョンをそろえる事ができる
 
+#### NetCommons3の定義ファイル
+
+* https://github.com/NetCommons3/NetCommons3/blob/master/composer.json
+* https://github.com/NetCommons3/NetCommons3/blob/master/composer.lock
+
 ### コマンド
 
 ##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
