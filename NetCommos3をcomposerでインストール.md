@@ -3,8 +3,8 @@
 #### 以下をインストールしておく
 
 * git
-* composer
-* bower
+* [composer](https://github.com/NetCommons3/NetCommons3/wiki/composer)
+* [bower](https://github.com/NetCommons3/NetCommons3/wiki/bower)
 * php-mcrypt
 
 #### コマンド
