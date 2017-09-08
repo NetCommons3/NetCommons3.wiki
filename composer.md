@@ -22,11 +22,11 @@ php -d allow_url_fopen=1 composer-setup.php
 php -r "unlink('composer-setup.php');"
 ```
 
-### php.iniの設定によってダウンロードできない時の対応
+#### php.iniの設定によってダウンロードできない時の対応
 
 phpコマンドの`-d`オプションを利用する
 
-#### エラーメッセージ
+##### エラーメッセージ
 
 ```
 php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
@@ -34,7 +34,7 @@ PHP Warning:  copy(): https:// wrapper is disabled in the server configuration b
 PHP Warning:  copy(https://getcomposer.org/installer): failed to open stream: no suitable wrapper could be found in Command line code on line 1
 ```
 
-#### 対応
+##### 対応
 
 ```
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
