@@ -15,6 +15,14 @@ $ cd NetCommons3
 $ php composer.phar install
 ```
 
+#### php.ini allow_url_fopen=0の時はこちら
+
+```
+$ git clone https://github.com/NetCommons3/NetCommons3.git
+$ cd NetCommons3
+$ php -d allow_url_fopen=1 composer.phar install
+```
+
 ### エラー1
 
 ```
