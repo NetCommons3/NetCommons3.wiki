@@ -23,7 +23,7 @@ $ cd NetCommons3
 $ php -d allow_url_fopen=1 composer.phar install
 ```
 
-### エラー1
+### エラー1の場合
 
 ```
 $ php composer.phar install
@@ -55,7 +55,7 @@ $ sudo yum install --enablerepo=epel libmcrypt
 $ sudo yum install --enablerepo=remi-php70 php-mcrypt
 ```
 
-### エラー2
+### エラー2の場合
 
 ```
 $ php composer.phar install
