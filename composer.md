@@ -1,3 +1,9 @@
+composerとは、PHPの依存管理ツール。
+php版のyum, apt-getです。
+phpライブラリのバージョンアップに伴う入れ替えが楽々です。
+
+公式サイトは下記です。
+
 ### Linuxでインストール
 
 https://getcomposer.org/download/
