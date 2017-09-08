@@ -68,8 +68,11 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 $ composer install
 ```
 
-##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします
+通常こっち。githubからリリースされた最新バージョンを取得します。
+
+##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします。 
 ```
 $ composer update
 ```
 
+開発時とかに。githubからまだリリースに含まれていない最新ソースを取得します。
