@@ -1,8 +1,12 @@
-bowerはnpmコマンドを使ってインストールするため、まずnpmコマンドを使えるようにする。
+bowerとは、JavaScript等の依存管理ツール。JavaScript版のyum, apt-getみたいなものです。
+
+JavaScriptライブラリのバージョンアップに伴う入れ替えが楽々です。
+
+bowerはnpmコマンドを使ってインストールするため、まずnpmコマンドを使えるようにします。
 
 ### Node.jsインストール
 
-Node.jsを入れて、 npmコマンドを使えるようにする
+Node.jsを入れて、 npmコマンドを使えるようにします
 
 #### CentOS7
 
