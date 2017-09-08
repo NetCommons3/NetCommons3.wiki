@@ -70,6 +70,8 @@ bowerのメインリポジトリはbowerサイトです。
 
 ### コマンド
 
+NetCommons3ではcomposerからbower コマンドを自動実行しているので、下記コマンドを使う機会はほぼないです。
+
 ##### // bower.jsonに記載されている内容に従って、パッケージをインストールします
 ```
 $ bower install
