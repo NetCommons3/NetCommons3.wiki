@@ -75,4 +75,4 @@ $ composer install
 $ composer update
 ```
 
-開発時とかに。githubからまだリリースに含まれていない最新ソースを取得します。
+githubからまだリリースに含まれていない最新ソースを取得します。
