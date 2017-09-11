@@ -23,14 +23,15 @@ $ cd NetCommons3
 $ php -d allow_url_fopen=1 composer.phar install
 ```
 
-### コマンドでNetCommons3をインストール
+#### NetCommons3をインストール
 
 ```
 $ cd NetCommons3/app
 $ Console/cake install.install
 ```
 
-### エラー1の場合
+### エラー対応
+#### エラー1の場合
 
 ```
 $ php composer.phar install
@@ -42,7 +43,7 @@ $ php composer.phar install
 
 php-mcryptがインストールされてない
 
-### 対応1
+#### 対応1
 
 php-mcryptをインストール
 
@@ -62,7 +63,7 @@ $ sudo yum install --enablerepo=epel libmcrypt
 $ sudo yum install --enablerepo=remi-php70 php-mcrypt
 ```
 
-### エラー2の場合
+#### エラー2の場合
 
 ```
 $ php composer.phar install
@@ -71,7 +72,7 @@ Downloading (failed)    Failed to download doctrine/annotations from dist: The "
 
 php.iniでallow_url_fopen=0になっている
 
-### 対応2
+#### 対応2
 
 一時的にallow_url_fopen=1にする
 
