@@ -23,6 +23,13 @@ $ cd NetCommons3
 $ php -d allow_url_fopen=1 composer.phar install
 ```
 
+### コマンドラインでNetCommons3をインストール
+
+```
+$ cd NetCommons3/app
+$ Console/cake install.install
+```
+
 ### エラー1の場合
 
 ```
