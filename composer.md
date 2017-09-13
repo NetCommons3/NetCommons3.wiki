@@ -9,20 +9,14 @@ composerとは、PHPの依存管理ツールです。php版のyum, apt-getみた
 
 ### インストールコマンド(Linux)
 
+リンク先を参照
 https://getcomposer.org/download/
 
-> ```
-> php -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
-> php composer-setup.php
-> php -r "unlink('composer-setup.php');"
-> ```
-
-#### php.ini allow_url_fopen=0の時はこちら
+#### php.ini allow_url_fopen=0の時は、下記2行を-dオプションでphp_iniの値を指定する
 
 ```
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 php -d allow_url_fopen=1 composer-setup.php
-php -r "unlink('composer-setup.php');"
 ```
 
 #### php.iniの設定によってダウンロードできない時の対応
