@@ -19,7 +19,8 @@ php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer
 php -d allow_url_fopen=1 composer-setup.php
 ```
 
-#### php.iniの設定によってダウンロードできない時の対応
+### エラー対応
+##### php.iniの設定によってダウンロードできない時の対応
 
 phpコマンドの`-d`オプションを利用する
 
