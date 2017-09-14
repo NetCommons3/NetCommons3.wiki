@@ -20,6 +20,8 @@
     * AngularJS1.x
     * Bootstrap3.x　　　...デザインテンプレート
 
+上記をふまえて[システム要件](https://github.com/NetCommons3/NetCommons3/wiki/システム要件)にまとめました
+
 ### 開発ツール
 
 | 依存管理ツール | 概要 |
