@@ -7,6 +7,8 @@ composerとは、PHPの依存管理ツールです。php版のyum, apt-getみた
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
 
+NetCommos3をcomposerでインストールは[こちら](../NetCommos3をcomposerでインストール)
+
 ## インストール
 
 ### Windows
