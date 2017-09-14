@@ -1,36 +1,67 @@
-### CentOS
 
-#### 以下をインストールしておく
+## 以下をインストールしておく
 
 * git
 * [composer](https://github.com/NetCommons3/NetCommons3/wiki/composer)
 * [bower](https://github.com/NetCommons3/NetCommons3/wiki/bower)
 * php-mcrypt
 
-#### コマンド
+## コマンド
 
 ```
 $ git clone https://github.com/NetCommons3/NetCommons3.git
 $ cd NetCommons3
+```
+
+NetCommons3ディレクトリにcomposerをインストールしてから、下記実行
+
+```
 $ php composer.phar install
 ```
 
-#### php.ini allow_url_fopen=0の時はこちら
+##### php.ini allow_url_fopen=0の時
 
 ```
-$ git clone https://github.com/NetCommons3/NetCommons3.git
-$ cd NetCommons3
 $ php -d allow_url_fopen=1 composer.phar install
 ```
 
-#### NetCommons3をインストール
+##### windows
+
+下記エラーがでます。composer.jsonにscriptsの記述があるが、Linuxとパスの区切り文字違いでwindowsは実行できない。
+
+https://github.com/NetCommons3/NetCommons3/blob/822f89ed3beffbb6775878ad4a449c4adc12da57/composer.json#L57
+
+bower installを実行するスクリプトなので、`bower install`を別途実行すればOK。
+
+###### エラー
+```
+> php composer.phar install
+Loading composer repositories with package information
+Installing dependencies (including require-dev) from lock file
+
+(中略)
+
+Generating autoload files
+> app/Console/cake install.install install_bower
+'app' は、内部コマンドまたは外部コマンド、
+操作可能なプログラムまたはバッチ ファイルとして認識されていません。
+Script app/Console/cake install.install install_bower handling the post-install-cmd event returned with error code 1
+```
+
+###### 対応
+
+```
+$ bower install
+```
+
+## NetCommons3をインストール
 
 ```
 $ cd NetCommons3/app
 $ Console/cake install.install
 ```
 
-### エラー対応
+#### エラー対応
 #### エラー1の場合
 
 ```
