@@ -2,26 +2,52 @@ bowerとは、JavaScript等の依存管理ツール。JavaScript版のyum, apt-g
 
 JavaScriptライブラリのバージョンアップに伴う入れ替えが楽々です。
 
-bowerはnpmコマンドを使ってインストールするため、まずnpmコマンドを使えるようにします。
+bowerはnpmコマンドを使ってインストールするため、npmコマンドを使えるようにします。
+また、bowerにはgit必須のため、gitをインストールします。
 
+* [gitインストール](#gitインストール)
 * [Node.jsインストール](#Node.jsインストール)
 * [bowerインストール](#bowerインストール)
 * [bowerのメインリポジトリ](#bowerのメインリポジトリ)
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
 
-### Node.jsインストール
+## gitインストール
+
+### windows
+
+ダウンロードしてインストール
+
+https://git-for-windows.github.io/
+
+この設定でインストールする。（bower対応）
+
+https://github.com/bower/bower#windows-users
+
+### CentOS
+
+```
+$ sudo yum install git
+```
+
+## Node.jsインストール
 
 Node.jsを入れて、 npmコマンドを使えるようにします
 
-#### CentOS7
+### Windows
+
+サイトからLTS版をダウンロードしてセットアップ
+
+https://nodejs.org/en/
+
+### CentOS7
 
 ```
 $ sudo yum install epel-release
 $ sudo yum install nodejs
 ```
 
-### bowerインストール
+## bowerインストール
 
 https://bower.io/#install-bower
 > ```
@@ -51,7 +77,7 @@ $ sudo yum install nodejs
 
 情報元：https://bugs.centos.org/view.php?id=13669&nbn=1
 
-### bowerのメインリポジトリ
+## bowerのメインリポジトリ
 
 bowerのメインリポジトリはbowerサイトです。
 
@@ -59,17 +85,17 @@ bowerのメインリポジトリはbowerサイトです。
 
 `bower install`をすると、bowerサイトを見て該当バージョンをダウンロードしてきます。
 
-### ファイル説明
+## ファイル説明
 
 * bower.json：定義ファイル。これを基にダウンロードしてくる
 * .bowerrc：設定ファイル。指定したディレクトリにダウンロード等、設定できる
 
-#### NetCommons3の定義ファイル
+### NetCommons3の定義ファイル
 
 * https://github.com/NetCommons3/NetCommons3/blob/master/bower.json
 * https://github.com/NetCommons3/NetCommons3/blob/master/.bowerrc
 
-### コマンド
+## コマンド
 
 NetCommons3ではcomposerからbower コマンドを自動実行しているので、下記コマンドを使う機会はほぼないです。
 
