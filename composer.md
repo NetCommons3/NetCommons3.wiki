@@ -2,14 +2,23 @@ composerとは、PHPの依存管理ツールです。php版のyum, apt-getみた
 
 利用すると、phpライブラリのバージョンアップに伴う入れ替えが楽々です。
 
-* [インストール(Linux)](#インストール(Linux))
+* [インストール](#インストール)
 * [Composerのメインリポジトリ](#Composerのメインリポジトリ)
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
 
-### インストールコマンド(Linux)
+## インストール
 
-リンク先を参照
+### Windows
+
+Manual DownloadのLatest Snapshotで`composer.phar`をダウンロードして配置
+
+https://getcomposer.org/download/
+
+### Linux
+
+コマンドでインストール。コマンドはリンク先を参照
+
 https://getcomposer.org/download/
 
 #### php.ini allow_url_fopen=0の時は、下記2行を-dオプションでphp_iniの値を指定する
@@ -18,8 +27,7 @@ https://getcomposer.org/download/
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 php -d allow_url_fopen=1 composer-setup.php
 ```
-
-### エラー対応
+#### エラー対応
 ##### php.iniの設定によってダウンロードできない時の対応
 
 phpコマンドの`-d`オプションを利用する
@@ -38,13 +46,13 @@ PHP Warning:  copy(https://getcomposer.org/installer): failed to open stream: no
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
 ```
 
-### Composerのメインリポジトリ
+## Composerのメインリポジトリ
 
 ComposerのメインリポジトリはPackagistです。<br>
 netcommons3も登録してあります。https://packagist.org/packages/netcommons/<br>
 `composer install`や`composer update`をすると、Packagistを見て該当バージョンをダウンロードしてきます。<br>
 
-### ファイル説明
+## ファイル説明
 
 * composer.json：composerの定義ファイル。これを基にダウンロードしてくる
 * composer.lock：composerでダウンロードしたバージョンを記録したファイル。これを共有することで、プロジェクトのメンバーと同一バージョンをそろえる事ができる
@@ -54,7 +62,7 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 * https://github.com/NetCommons3/NetCommons3/blob/master/composer.json
 * https://github.com/NetCommons3/NetCommons3/blob/master/composer.lock
 
-### コマンド
+## コマンド
 
 ##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
 ```
