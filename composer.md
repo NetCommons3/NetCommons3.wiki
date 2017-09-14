@@ -66,14 +66,14 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 
 ##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
 ```
-$ composer install
+$ php composer.phar install
 ```
 
 通常こっち。githubからリリースされた最新バージョンを取得します。
 
 ##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします。 
 ```
-$ composer update
+$ php composer.phar update --prefer-source
 ```
 
-githubからまだリリースに含まれていない最新ソースを取得します。
+開発者はこっち。githubからまだリリースに含まれていない最新ソースを取得します。`.git`も取得します
