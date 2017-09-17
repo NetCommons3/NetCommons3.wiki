@@ -26,3 +26,7 @@ extension=imagick.so
 # apachectl configtest
 # systemctl restart httpd
 ```
+
+##### 参考リンク
+
+http://qiita.com/machio77777/items/2fc2ddba63353c378b3e
