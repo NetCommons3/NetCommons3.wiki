@@ -147,24 +147,31 @@
     * [Utility.NetCommonsUrl](https://netcommons3.github.io/NetCommons3Docs/phpdoc/NetCommons/classes/NetCommonsUrl.html)
 
 ## Tips
+
 * [コーディングTips](https://github.com/NetCommons3/NetCommons3/wiki/コーディングTips)
 * [NetCommonsプラグイン開発Tips](https://github.com/NetCommons3/NetCommons3/wiki/NetCommonsプラグイン開発Tips)
-* CakePHP
+
+#### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
-* GitHub
+
+#### GitHub
   * [GitHubのファイルサイズ制限](https://github.com/NetCommons3/NetCommons3/wiki/GitHubのファイルサイズ制限)
   * [GitHubカンニング・ペーパー - GitやGitHubの隠された機能やよく知られていない機能の一覧(外部リンク)](https://github.com/tiimgreen/github-cheat-sheet/blob/master/README.ja.md)
-* composerとbower
+
+#### composerとbower
   * [composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
   * [NetCommos3をcomposerでインストール](https://github.com/NetCommons3/NetCommons3/wiki/NetCommos3をcomposerでインストール)
-* TravisCI
+
+#### TravisCI
   * [travisテストを早くなる、sudo false対応](https://github.com/NetCommons3/NetCommons3/issues/706)
-* Vagrant
+
+#### Vagrant
   * [windows-updateでvagrant-upエラー](https://github.com/NetCommons3/NetCommons3/wiki/windows-updateでvagrant-upエラー)
   * [VagrantとVBoxの関係が切れた](https://github.com/NetCommons3/NetCommons3/wiki/VagrantとVBoxの関係が切れた)
   * [vagrant up でAuthentication failure. Retrying...](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag%20for%20Ubuntu%2012.04%20LTS%20%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86)
   * [Vagrantで作成したUbuntu環境の各種バージョン](https://github.com/NetCommons3/NetCommons3/wiki/Vagrantで作成したUbuntu環境の各種バージョン)
-* 動画
+
+#### 動画
   * [ffmpag for Ubuntu 12.04 LTS インストール手順](https://github.com/NetCommons3/NetCommons3/wiki/ffmpag%20for%20Ubuntu%2012.04%20LTS%20%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E6%89%8B%E9%A0%86)
   * [ffmpag最新版をほぼ全自動ビルドしてインストール。Ubuntu, CentOS対応(外部リンク)](http://www.jifu-labo.net/2015/09/ffmpeg_build/)
   * [（編集長以上が使える）ダウンロードリンクを使用しないカスタマイズ](https://github.com/NetCommons3/Videos/blob/e504a75e4d92caaadff15bcffe8581d8459bc573/Controller/VideosController.php#L40)
