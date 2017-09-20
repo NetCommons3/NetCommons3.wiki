@@ -3,7 +3,7 @@
 ### CentOS7
 
 ```
-# yum install ImageMagick ImageMagick-devel
+# yum install ImageMagick ImageMagick-devel gcc
 # pecl install imagick
 ```
 
