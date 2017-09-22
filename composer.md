@@ -85,3 +85,7 @@ $ php composer.phar update --prefer-source
 $ php composer.phar require netcommons/nc2-to-nc3
 ```
 `php composer.phar install`した後から、追加でパッケージを追加したい場合に使えます。
+
+###### link  
+https://getcomposer.org/doc/03-cli.md#require
+
