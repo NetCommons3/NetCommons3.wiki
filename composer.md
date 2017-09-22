@@ -79,3 +79,9 @@ $ php composer.phar update --prefer-source
 ```
 
 開発者はこっち。githubからまだリリースに含まれていない最新ソースを取得します。`.git`も取得します
+
+##### // パッケージを後から追加する
+```
+$ php composer.phar require netcommons/nc2-to-nc3
+```
+`php composer.phar install`した後から、追加でパッケージを追加したい場合に使えます。
