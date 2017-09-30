@@ -2,6 +2,14 @@
 
 https://developers.google.com/closure/utilities/docs/linter_howto
 
+### gjslintインストール(CentOS7)
+
+```
+# yum install epel-release
+# yum install python-pip python-six
+# pip install https://github.com/google/closure-linter/zipball/master
+```
+
 ### チェックコマンド
 
 ```
