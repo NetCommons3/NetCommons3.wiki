@@ -13,7 +13,7 @@ https://developers.google.com/closure/utilities/docs/linter_howto
 ### チェックコマンド
 
 ```
-gjslint --strict --max_line_length 100 -x jquery.js,jquery.cookie.js,js_debug_toolbar.js,travis.karma.conf.js,my.karma.conf.js
+$ gjslint -r /var/www/html/nc3/app/Plugin/Wysiwyg --strict --max_line_length 100 -x jquery.js,jquery.cookie.js,js_debug_toolbar.js,travis.karma.conf.js,my.karma.conf.js -e jasmine_examples,HTMLPurifier/Printer,webroot/js/langs
 ```
 TravisCIテストで実行しているコマンドを参考にしました。
 
