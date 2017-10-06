@@ -73,7 +73,14 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 $ php composer.phar install
 ```
 
-通常こっち。githubからリリースされた最新バージョンを取得します。
+開発はこっち。githubからリリースされた最新バージョンを取得します。
+
+##### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
+```
+$ php composer.phar install --no-dev
+```
+
+本番運用ならこっち。開発ライブラリ（phpunit）とか入れないバージョン
 
 ##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします。 
 ```
