@@ -27,7 +27,9 @@ https://getcomposer.org/download/
 
 ```
 php -d allow_url_fopen=1 -r "copy('https://getcomposer.org/installer', 'composer-setup.php');"
+php -r "if (hash_file('SHA384', 'composer-setup.php') === 'ハッシュ値はcomposerのバージョン変わるたびに変わるので、https://getcomposer.org/download/を見てね') { echo 'Installer verified'; } else { echo 'Installer corrupt'; unlink('composer-setup.php'); } echo PHP_EOL;"
 php -d allow_url_fopen=1 composer-setup.php
+php -r "unlink('composer-setup.php');"
 ```
 #### エラー対応
 ##### php.iniの設定によってダウンロードできない時の対応
