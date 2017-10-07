@@ -114,7 +114,7 @@ $ Console/cake install.install
 
 ```
 $ cd NetCommons3/app
-$ Console/cake PluginManager.update_all
+$ Console/cake PluginManager.update_all update_all
 ```
 #### link
 https://nc2.netcommons.org/ヘルプデスク/NetCommons3/バージョンアップ方法/
