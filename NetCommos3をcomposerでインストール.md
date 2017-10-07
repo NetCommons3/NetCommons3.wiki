@@ -16,7 +16,7 @@ $ cd NetCommons3
 NetCommons3ディレクトリにcomposerをインストールしてから、下記実行
 
 ```
-$ php composer.phar install
+$ php composer.phar install --no-dev
 ```
 
 ##### php.ini allow_url_fopen=0の時
