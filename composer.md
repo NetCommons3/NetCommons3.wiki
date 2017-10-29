@@ -99,8 +99,8 @@ $ php composer.phar require netcommons/nc2-to-nc3
 ```
 $ php composer.phar require --update-no-dev --ignore-platform-reqs
 ```
-本番運用で開発ライブラリ不要の時は`--update-no-dev`付ける。
-`--update-no-dev`でも開発ライブラリが原因で下記エラーを無視するには、`--ignore-platform-reqs`付ける。
+本番運用で開発ライブラリ不要の時は`--update-no-dev`付ける。  
+`--update-no-dev`でも開発ライブラリが原因で下記エラーを無視したい場合は、`--ignore-platform-reqs`付ける。
 
 ###### エラー
 ```
@@ -108,7 +108,6 @@ $ php composer.phar require --update-no-dev --ignore-platform-reqs
     - Installation request for phpunit/phpunit (locked at 5.7.22, required as *@stable) -> satisfiable by phpunit/phpunit[5.7.22].
     - phpunit/phpunit 5.7.22 requires php ^5.6 || ^7.0 -> your PHP version (5.4.16) does not satisfy that requirement.
 ```
-
 
 ###### link  
 https://getcomposer.org/doc/03-cli.md#install  
