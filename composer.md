@@ -97,7 +97,7 @@ $ php composer.phar require netcommons/nc2-to-nc3
 
 ##### // パッケージを後から追加する（本番運用）
 ```
-$ php composer.phar require --update-no-dev --ignore-platform-reqs
+$ php composer.phar require --update-no-dev --ignore-platform-reqs netcommons/nc2-to-nc3
 ```
 本番運用で開発ライブラリ不要の時は`--update-no-dev`付ける。  
 `--update-no-dev`でも開発ライブラリが原因で下記エラーを無視したい場合は、`--ignore-platform-reqs`付ける。
