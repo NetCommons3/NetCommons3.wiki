@@ -152,6 +152,7 @@
 * [NetCommonsプラグイン開発Tips](NetCommonsプラグイン開発Tips)
 * [デザインTips](デザインTips)
 * [既存のプラグインをコピーして新しいプラグインを作成する](既存のプラグインをコピーして新しいプラグインを作成する)
+* [Let's Encrypt対応](Let's-Encrypt対応)
 
 #### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
