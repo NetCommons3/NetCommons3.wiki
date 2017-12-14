@@ -22,7 +22,7 @@ $ php composer.phar install --no-dev
 ##### php.ini allow_url_fopen=0の時
 
 ```
-$ php -d allow_url_fopen=1 composer.phar install
+$ php -d allow_url_fopen=1 composer.phar install --no-dev
 ```
 
 ###### エラー1の場合
