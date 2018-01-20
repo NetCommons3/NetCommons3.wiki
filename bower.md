@@ -11,6 +11,7 @@ bowerはnpmコマンドを使ってインストールするため、npmコマン
 * [bowerのメインリポジトリ](#bowerのメインリポジトリ)
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
+* [Topic](#Topic)
 
 ## gitインストール
 
@@ -104,4 +105,14 @@ NetCommons3ではcomposerからbower コマンドを自動実行しているの�
 $ bower install
 ```
 
+## Topic
 
+### bower.jsonのバージョン指定ルール
+
+公式ドキュメント<br>
+https://github.com/bower/spec/blob/master/json.md#dependencies
+> dependencies
+> Value must be a valid semver range,
+
+semver range<br>
+https://github.com/npm/node-semver/blob/master/README.md#ranges
