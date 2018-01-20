@@ -109,10 +109,10 @@ $ bower install
 
 ### bower.jsonのバージョン指定ルール
 
-公式ドキュメント<br>
+bower公式ドキュメント<br>
 https://github.com/bower/spec/blob/master/json.md#dependencies
 > dependencies
-> Value must be a valid semver range,
+> Value must be a valid semver range...
 
 semver range<br>
 https://github.com/npm/node-semver/blob/master/README.md#ranges
