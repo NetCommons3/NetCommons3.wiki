@@ -116,3 +116,7 @@ https://github.com/bower/spec/blob/master/json.md#dependencies
 
 semver range<br>
 https://github.com/npm/node-semver/blob/master/README.md#ranges
+
+### composerとbowerのバージョニング
+
+[composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
