@@ -7,3 +7,9 @@ TravisCIテストで実行しているコマンドを参考にしました。
 
 ### 参考
 https://github.com/NetCommons3/NetCommons3/blob/master/tools/build/plugins/cakephp/travis/main.sh
+
+phpcsのコマンドは、composerで開発ライブラリも一緒にダウンロードすると、付いてきます。
+コマンドのパス例
+```
+/var/www/html/nc3/vendors/squizlabs/php_codesniffer/scripts/phpcs
+```
