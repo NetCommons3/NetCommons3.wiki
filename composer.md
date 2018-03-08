@@ -81,7 +81,7 @@ $ php composer.phar install
 $ php composer.phar install --no-dev
 ```
 
-##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします。 
+##### // composer.lockを無視してcomposer.jsonを元にパッケージをインストールします。 
 開発者はこっち。githubからまだリリースに含まれていない最新ソースを取得します。`.git`も取得します
 ```
 $ php composer.phar update --prefer-source
