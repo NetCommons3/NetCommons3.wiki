@@ -69,38 +69,36 @@ netcommons3も登録してあります。https://packagist.org/packages/netcommo
 ## コマンド
 
 ##### // composer.jsonに記載されている内容、もしくはcomposer.lockに記載されている内容に従って、パッケージをインストールします
+githubから最新のリリースバージョンを取得します。
 ```
 $ php composer.phar install
 ```
 
-開発はこっち。githubからリリースされた最新バージョンを取得します。
 
 ##### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
+本番運用ならこっち。開発ライブラリ（phpunit）とか入れないバージョン
 ```
 $ php composer.phar install --no-dev
 ```
 
-本番運用ならこっち。開発ライブラリ（phpunit）とか入れないバージョン
-
 ##### // composer.lockを無視してパッケージをcomposer.jsonを元にインストールします。 
+開発者はこっち。githubからまだリリースに含まれていない最新ソースを取得します。`.git`も取得します
 ```
 $ php composer.phar update --prefer-source
 ```
 
-開発者はこっち。githubからまだリリースに含まれていない最新ソースを取得します。`.git`も取得します
-
 ##### // パッケージを後から追加する
+`php composer.phar install`した後から、追加でパッケージを追加したい場合に使います。
 ```
 $ php composer.phar require netcommons/nc2-to-nc3
 ```
-`php composer.phar install`した後から、追加でパッケージを追加したい場合に使います。
 
 ##### // パッケージを後から追加する（本番運用）
+本番運用で開発ライブラリ不要の時は`--update-no-dev`付ける。  
+`--update-no-dev`でも開発ライブラリが原因で下記エラーを無視したい場合は、`--ignore-platform-reqs`付ける。
 ```
 $ php composer.phar require --update-no-dev --ignore-platform-reqs netcommons/nc2-to-nc3
 ```
-本番運用で開発ライブラリ不要の時は`--update-no-dev`付ける。  
-`--update-no-dev`でも開発ライブラリが原因で下記エラーを無視したい場合は、`--ignore-platform-reqs`付ける。
 
 ###### エラー
 ```
