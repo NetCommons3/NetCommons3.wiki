@@ -168,6 +168,7 @@
 
 #### TravisCI
   * [travisテストを早くなる、sudo false対応](https://github.com/NetCommons3/NetCommons3/issues/706)
+  * [travisテストの設定とそのShell](https://github.com/NetCommons3/NetCommons3/wiki/travisテストの設定とそのShell)
 
 #### Vagrant
   * [windows-updateでvagrant-upエラー](https://github.com/NetCommons3/NetCommons3/wiki/windows-updateでvagrant-upエラー)
