@@ -34,5 +34,5 @@ https://github.com/NetCommons3/NetCommons3/blob/3.1.7/tools/build/plugins/cakeph
 まずはここまで。
 他のディレクトリ（https://github.com/NetCommons3/NetCommons3/tree/3.1.7/tools/build/ ）にpre.shとかあるけど、使ってるのかどうか不明のため、要調査です。
 
-要調査
+要調査<br>
 https://github.com/NetCommons3/NetCommons3/issues/1220
