@@ -36,3 +36,6 @@ https://github.com/NetCommons3/NetCommons3/blob/3.1.7/tools/build/plugins/cakeph
 
 要調査<br>
 https://github.com/NetCommons3/NetCommons3/issues/1220
+
+NetCommons3でトラビスエラーのメモ<br>
+https://github.com/NetCommons3/NetCommons3/issues/1198
