@@ -31,10 +31,7 @@ https://github.com/NetCommons3/NetCommons3/blob/3.1.7/tools/build/plugins/cakeph
 https://github.com/NetCommons3/NetCommons3/blob/3.1.7/tools/build/plugins/cakephp/travis/main.sh
 https://github.com/NetCommons3/NetCommons3/blob/3.1.7/tools/build/plugins/cakephp/travis/post.sh
 
-まずはここまで。
-他のディレクトリ（https://github.com/NetCommons3/NetCommons3/tree/3.1.7/tools/build/ ）にpre.shとかあるけど、使ってるのかどうか不明のため、要調査です。
-
-要調査<br>
+調査結果<br>
 https://github.com/NetCommons3/NetCommons3/issues/1220
 
 NetCommons3でトラビスエラーのメモ<br>
