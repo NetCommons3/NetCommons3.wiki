@@ -6,6 +6,7 @@ composerとは、PHPの依存管理ツールです。php版のyum, apt-getみた
 * [Composerのメインリポジトリ](#Composerのメインリポジトリ)
 * [ファイル説明](#ファイル説明)
 * [コマンド](#コマンド)
+* [Topic](#topic)
 
 NetCommos3をcomposerでインストールは[こちら](NetCommos3をcomposerでインストール)
 
@@ -111,3 +112,8 @@ $ php composer.phar require --update-no-dev --ignore-platform-reqs netcommons/nc
 https://getcomposer.org/doc/03-cli.md#install  
 https://getcomposer.org/doc/03-cli.md#require
 
+## Topic
+
+### composerとbowerのバージョニング
+
+[composerとbowerのバージョニング](https://github.com/NetCommons3/NetCommons3/wiki/composerとbowerのバージョニング)
