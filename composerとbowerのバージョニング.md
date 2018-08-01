@@ -17,3 +17,10 @@ composer.jsonで「~1.2」と書くと、「>=1.2.0 <2.0.0」の範囲までな�
 bower.jsonで「~1.2」と書いても、「>=1.2.0 <1.3.0」の範囲までしかならない。
 なので、誤解を招かないようにbower.jsonでは、「>=」の方が良いと思われる。
 ```
+
+### composer対象バージョン確認サイト
+
+https://semver.mwl.be/
+
+入力例）<br />
+https://semver.mwl.be/#?package=netcommons%2Fnetcommons3&version=%5E3.1&minimum-stability=stable
