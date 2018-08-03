@@ -79,7 +79,7 @@ $ php composer.phar install
 ##### // composer.jsonに記載されている内容で、本番運用で開発ライブラリ不要の時は`--no-dev`付ける
 本番運用ならこっち。開発ライブラリ（phpunit）とか入れないバージョン
 ```
-$ php composer.phar install --no-dev
+$ php -d allow_url_fopen=1 composer.phar install --no-dev
 ```
 
 ##### // composer.lockを無視してcomposer.jsonを元にパッケージをインストールします。 
