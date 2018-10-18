@@ -24,5 +24,5 @@ $ fixjsstyle path/to/file.js
 ```
 
 ### 参考
-https://github.com/NetCommons3/NetCommons3/blob/master/tools/build/plugins/cakephp/travis/main.sh
-https://developers.google.com/closure/utilities/
+* https://github.com/NetCommons3/NetCommons3/blob/master/tools/build/plugins/cakephp/travis/main.sh
+ * https://developers.google.com/closure/utilities/
