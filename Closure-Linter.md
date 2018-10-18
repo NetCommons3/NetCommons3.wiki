@@ -17,5 +17,11 @@ $ gjslint -r /var/www/html/nc3/app/Plugin/Wysiwyg --strict --max_line_length 100
 ```
 TravisCIテストで実行しているコマンドを参考にしました。
 
+### チェック指摘内容の自動修正コマンド
+
+```
+$ fixjsstyle path/to/file.js
+```
+
 ### 参考
 https://github.com/NetCommons3/NetCommons3/blob/master/tools/build/plugins/cakephp/travis/main.sh
