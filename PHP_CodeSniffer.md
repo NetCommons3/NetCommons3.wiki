@@ -65,5 +65,8 @@ https://github.com/cakephp/cakephp/blob/2.x/composer.json#L29
 
 composer.jsonのバージョン指定<br>
 http://blog.a-way-out.net/blog/2015/06/19/composer-version-tilde-and-caret/
-> ^1.1	1.1.0以上、2.0.0未満
-> ~0.3	0.3.0以上、1.0.0未満
+```
+^1.1	1.1.0以上、2.0.0未満
+~0.3	0.3.0以上、1.0.0未満
+```
+いずれissueに移動
