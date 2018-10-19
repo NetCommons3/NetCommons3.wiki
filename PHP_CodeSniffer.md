@@ -29,18 +29,18 @@ $ source ~/.bash_profile
 
 ### memo 
 
-自動修正コマンド phpcbf があるけど、PHP_CodeSnifferが古く(1.4.x)コマンドがないため利用できない。
+自動修正コマンド phpcbf があるけど、PHP_CodeSnifferが古く(1.4.x)コマンドがないため利用できない。<br>
 https://github.com/NetCommons3/NetCommons3/blob/master/composer.json#L26
 >        "cakephp/cakephp-codesniffer":  "~1.0@stable",
-↓
-cakephpのコード規約
+↓<br>
+cakephpのコード規約<br>
 https://github.com/cakephp/cakephp-codesniffer/blob/1.x/composer.json#L21
 >        "squizlabs/php_codesniffer": "^1.4.0"
-↓
+↓<br>
 https://github.com/squizlabs/PHP_CodeSniffer/tree/1.4.8/scripts
-phpcbfない。
-
-phpcbfが追加されたのは、2.x系からのようです。
+phpcbfない。<br>
+<br>
+phpcbfが追加されたのは、2.x系からのようです。<br>
 https://github.com/squizlabs/PHP_CodeSniffer/tree/2.0.0/scripts
 
 
