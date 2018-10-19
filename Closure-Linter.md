@@ -20,7 +20,7 @@ TravisCIテストで実行しているコマンドを参考にしました。
 ### チェック指摘内容の自動修正コマンド
 
 ```
-$ fixjsstyle path/to/file.js
+$ fixjsstyle -r /var/www/html/nc3/app/Plugin/Wysiwyg --strict --max_line_length 100 -x jquery.js,jquery.cookie.js,js_debug_toolbar.js,travis.karma.conf.js,my.karma.conf.js -e jasmine_examples,HTMLPurifier/Printer,webroot/js/langs
 ```
 
 ### 参考
