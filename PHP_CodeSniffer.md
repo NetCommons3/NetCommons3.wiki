@@ -45,4 +45,6 @@ phpcbfない。<br>
 phpcbfが追加されたのは、2.x系からのようです。<br>
 https://github.com/squizlabs/PHP_CodeSniffer/tree/2.0.0/scripts
 
+cakephpのコード規約 2.xの最新とればいけそう。<br>
+https://github.com/cakephp/cakephp-codesniffer/blob/2.4.0/composer.json
 
