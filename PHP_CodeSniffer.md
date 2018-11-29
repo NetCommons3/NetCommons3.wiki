@@ -1,9 +1,16 @@
 ### チェックコマンド
 
 ```
-phpcs -p --extensions=php,ctp --standard=.
+phpcs -p --extensions=php,ctp --standard=/var/www/html/nc3/vendors/cakephp/cakephp-codesniffer/CakePHP <チェックするファイル>
 ```
 TravisCIテストで実行しているコマンドを参考にしました。
+
+### コマンド例
+
+NC3ドキュメントルート /var/www/appの場合
+```
+$ /var/www/app/vendors/squizlabs/php_codesniffer/scripts/phpcs -p --extensions=php,ctp --standard=/var/www/app/vendors/cakephp/cakephp-codesniffer/CakePHP /var/www/app/app/Plugin/Videos/Controller/VideosController.php
+```
 
 ### 参考
 https://github.com/NetCommons3/NetCommons3/blob/master/tools/build/plugins/cakephp/travis/main.sh
