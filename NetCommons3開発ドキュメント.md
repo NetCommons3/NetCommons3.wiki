@@ -182,7 +182,7 @@
   * [（編集長以上が使える）ダウンロードリンクを使用しないカスタマイズ](https://github.com/NetCommons3/Videos/blob/e504a75e4d92caaadff15bcffe8581d8459bc573/Controller/VideosController.php#L40)
 
 #### テーマ
- * [テーマの修正方法](テーマの修正方法)
+ * [修正したテーマの反映方法](修正したテーマの反映方法)
 
 ## 用語集
 * ボックス
