@@ -31,5 +31,6 @@ body.body-nologgedin {
 
 ### link
 
-https://github.com/NetCommons3/NetCommons/commit/95def41e6549b6a33e6fb7566c76e7d4ba4b10d0  
-https://github.com/NetCommons3/Pages/commit/fa20729077b236e3d3e5b0ab8ba52f9c81bf002f
+ * https://github.com/NetCommons3/NetCommons/commit/95def41e6549b6a33e6fb7566c76e7d4ba4b10d0  
+ * https://github.com/NetCommons3/Pages/commit/fa20729077b236e3d3e5b0ab8ba52f9c81bf002f
+ * [修正したテーマの反映方法](修正したテーマの反映方法)
