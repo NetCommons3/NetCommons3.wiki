@@ -36,4 +36,4 @@ Welcome to the NetCommons3 wiki!
 - 非公式（日本語）
     - [翻訳 GitHub Help - GitHub Flavored Markdown - Qiita](http://qiita.com/qurage/items/a2f3f52c60d7c64b2e08)
 
-クリエイティブコモンズの著者表示:Yuki Fujiwara
+クリエイティブコモンズの著者表示:[Yuki Fujiwara](https://github.com/sky-y)
