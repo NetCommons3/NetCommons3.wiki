@@ -2,6 +2,7 @@ Welcome to the NetCommons3 wiki!
 
 # [NetCommons3開発ドキュメントはこちら](https://github.com/NetCommons3/NetCommons3/wiki/NetCommons3開発ドキュメント)
 
+# wikiの編集方法
 ## はじめに
 
 困ったらこれを読みましょう。
