@@ -154,6 +154,7 @@
 * [既存のプラグインをコピーして新しいプラグインを作成する](既存のプラグインをコピーして新しいプラグインを作成する)
 * [Let's Encrypt対応](Let's-Encrypt対応)
 * [拡張プラグインのインストール・アンインストール](拡張プラグインのインストール・アンインストール)
+* [NetCommonsで静的ページを追加「app/webroot」](NetCommonsで静的ページを追加「app/webroot」)
 
 #### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
