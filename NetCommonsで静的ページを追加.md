@@ -2,7 +2,7 @@
 
 app/webroot配下に静的ページ(html等)を配置すると、静的ページが見れます。
 
-#### 例
+#### 具体的な例
 |項目|説明|
 |-----|----|
 |html配置場所| app/webroot/にlocation.html配置|
@@ -16,5 +16,5 @@ app/webroot配下に静的ページ(html等)を配置すると、静的ページ
 
 ### 参考リンク
 
-* NetCommons3はフレームワークにcakephpを使っているため、cakephpを解説しているウェブサイトが役に立ちます。
+* NetCommons3はフレームワークにcakephpを使っているため、cakephpを解説しているウェブサイトが参考になります
   * http://raining.bear-life.com/cakephp/cakephpで静的ページを追加
