@@ -155,6 +155,7 @@
 * [Let's Encrypt対応](Let's-Encrypt対応)
 * [拡張プラグインのインストール・アンインストール](拡張プラグインのインストール・アンインストール)
 * [NetCommonsで静的ページを追加](NetCommonsで静的ページを追加)
+* [netcommons 3のサーバー環境 PHP 7.2への対応](netcommons 3のサーバー環境 PHP 7.2への対応)
 
 #### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
