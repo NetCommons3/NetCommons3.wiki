@@ -12,3 +12,7 @@ staynorthのサイト
 netcommonsの掲示板
 
 [デザインカスタマイズで必要なものは?](https://nc2.netcommons.org/bbnoqjadt-18477/?block_id=18477&active_action=bbs_view_main_post&post_id=15900)
+
+プラグインのテーマ
+
+[NC3掲示板でのEddy Kさん](ttps://www.netcommons.org/bbses/bbs_articles/view/776/74e5cd2b8dada79e369c9b8458a533b7?frame_id=195#!#bbs-article-307)
