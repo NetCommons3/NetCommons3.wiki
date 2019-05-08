@@ -4,7 +4,8 @@ Welcome to the NetCommons3 wiki!
 
 # wikiの編集方法
 ## はじめに
-例（Tipsに追加をしたいとき）``
+例（Tipsに追加をしたいとき
+
 　-右カラムの「NetCommons3開発ドキュメント」をクリック。
 　-表示される画面にtipsがでてくるので、画面右上のeditをクリック。
 　-前例をコピーして、内容を今回様に編集し、右下のpagesaveをクリック。
