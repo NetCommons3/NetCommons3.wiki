@@ -156,6 +156,7 @@
 * [拡張プラグインのインストール・アンインストール](拡張プラグインのインストール・アンインストール)
 * [NetCommonsで静的ページを追加](NetCommonsで静的ページを追加)
 * [NetCommons3のサーバー環境php7.2対応策](NetCommons3のサーバー環境php7.2対応策)
+* [NetCommons3テーマカスのタマイズ](NetCommons3テーマカスのタマイズ)
 
 #### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
