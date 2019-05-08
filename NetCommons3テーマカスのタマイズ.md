@@ -15,4 +15,4 @@ netcommonsの掲示板
 
 プラグインのテーマ
 
-[NC3掲示板でのEddy Kさん](ttps://www.netcommons.org/bbses/bbs_articles/view/776/74e5cd2b8dada79e369c9b8458a533b7?frame_id=195#!#bbs-article-307)
+[NC3掲示板でのEddy Kさん](https://www.netcommons.org/bbses/bbs_articles/view/776/74e5cd2b8dada79e369c9b8458a533b7?frame_id=195#!#bbs-article-307)
