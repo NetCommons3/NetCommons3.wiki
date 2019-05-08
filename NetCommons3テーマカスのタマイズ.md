@@ -16,3 +16,8 @@ netcommonsの掲示板
 プラグインのテーマ
 
 [NC3掲示板でのEddy Kさん](https://www.netcommons.org/bbses/bbs_articles/view/776/74e5cd2b8dada79e369c9b8458a533b7?frame_id=195#!#bbs-article-307)
+
+エディ・ケイさんのサイト
+
+[https://demo-nc3.eddy-k.jp/download](https://demo-nc3.eddy-k.jp/download)
+
