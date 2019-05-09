@@ -21,3 +21,7 @@ netcommonsの掲示板
 
 [https://demo-nc3.eddy-k.jp/download](https://demo-nc3.eddy-k.jp/download)
 
+永井賢治さんのサイト
+
+[https://www.nc.k-nagai.com/nc/page_20190205002149](https://www.nc.k-nagai.com/nc/page_20190205002149)
+
