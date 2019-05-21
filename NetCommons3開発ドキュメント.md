@@ -159,6 +159,7 @@
 * [NetCommons3テーマカスのタマイズ](NetCommons3テーマカスのタマイズ)
 * [googleアナリスティクスのトラッキングコードの配置場所](googleアナリスティクスのトラッキングコードの配置場所)
 * [fabicon変更方法](fabicon変更方法)
+* [バックアップ・リストア方法](バックアップ・リストア方法方法)
 
 #### CakePHP
   * [recursiveの正しい理解CakePHP(外部リンク)](http://www.cpa-lab.com/tech/081)
